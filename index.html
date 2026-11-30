@@ -876,7 +876,7 @@
   <div class="thumb-grid" id="thumb-grid"></div>
 </div>
 
-<!-- 匯出與雲端硬碟分享彈窗（已移除 GitHub 引導） -->
+<!-- 匯出與雲端硬碟分享彈窗 -->
 <div class="modal-backdrop" id="export-modal">
   <div class="modal-box">
     <div class="modal-header">
@@ -887,7 +887,6 @@
       目前作品：<strong style="color:#f8fafc;" id="export-summary-text">未命名（0 頁）</strong>
     </div>
 
-    <!-- 選項一：純閱讀分享版 -->
     <div class="export-option-card">
       <strong>
         <span>📖 純閱讀分享版（適合學生、家長與親友瀏覽）</span>
@@ -902,7 +901,6 @@
       </div>
     </div>
 
-    <!-- 選項二：完整工作站版 -->
     <div class="export-option-card">
       <strong>
         <span>🛠️ 完整工作站版（適合自己備份或分享給同事重製）</span>
@@ -917,11 +915,10 @@
       </div>
     </div>
 
-    <!-- 登錄雲端硬碟連結到書櫃 -->
     <div class="cloud-link-box">
       <h4>☁️ 上傳雲端硬碟後，將分享連結登錄到「我的書櫃」</h4>
       <p>
-        將匯出的 HTML 檔存進您的 Google 雲端硬碟並開啟「知道連結的任何人皆可檢視」，把複製的雲端連結貼在下方儲存，之後打開書櫃就能一鍵開啟或複製分享給大家：
+        將匯出的 HTML 檔存進您的 Google 雲端硬碟並開啟「知道連結的任何人皆可檢視」，把複製的雲端連結貼在下方儲存，之後打開書櫃就能一鍵開啟或複製分享給大家。點擊連結看到空白頁時，點擊右上角 ⋮ 或「開啟方式」並選擇 Chrome，即可看到完整的電子書畫面與頁數。
       </p>
       <div class="cloud-input-row">
         <input type="url" id="export-cloud-url-input" placeholder="貼上 https://drive.google.com/... 分享連結">
@@ -1022,6 +1019,10 @@
       <input type="file" id="import-json-input" accept=".json,application/json" style="display:none">
     </div>
 
+    <div style="background:rgba(16,185,129,0.12);border:1px solid rgba(52,211,153,0.35);border-radius:8px;padding:8px 11px;font-size:12px;color:#a7f3d0;line-height:1.55;">
+      💡 點擊連結看到空白頁時，點擊右上角 ⋮ 或「開啟方式」並選擇 Chrome，即可看到完整的電子書畫面與頁數。
+    </div>
+
     <!-- 書櫃分類篩選頁籤 -->
     <div class="shelf-tabs" id="shelf-tabs">
       <button class="shelf-tab-btn active" data-kind="all">📚 全部館藏</button>
@@ -1075,8 +1076,8 @@
 const EMBEDDED_BOOK = /*__EMBEDDED_BOOK__*/ null /*__END_EMBEDDED_BOOK__*/;
 const EMBEDDED_LIBRARY = /*__EMBEDDED_LIBRARY__*/ null /*__END_EMBEDDED_LIBRARY__*/;
 const EMBEDDED_READER_ONLY = /*__READER_ONLY__*/ false /*__END_READER_ONLY__*/;
-const STORAGE_KEY_BOOKS = "universal_3d_ebook_library_v5";
-const STORAGE_KEY_ACTIVE_ID = "universal_3d_ebook_active_id_v5";
+const STORAGE_KEY_BOOKS = "universal_3d_ebook_library_v6";
+const STORAGE_KEY_ACTIVE_ID = "universal_3d_ebook_active_id_v6";
 
 const QUALITY_PRESETS = {
   hd: { maxSide: 2000, quality: 0.86, label: "高畫質投影" },
@@ -1190,9 +1191,11 @@ function initApp() {
 
   try {
     const raw = localStorage.getItem(STORAGE_KEY_BOOKS) ||
+                localStorage.getItem("universal_3d_ebook_library_v5") ||
                 localStorage.getItem("universal_3d_ebook_library_v4") ||
                 localStorage.getItem("universal_3d_ebook_library_v3");
     const activeId = localStorage.getItem(STORAGE_KEY_ACTIVE_ID) ||
+                     localStorage.getItem("universal_3d_ebook_active_id_v5") ||
                      localStorage.getItem("universal_3d_ebook_active_id_v4") ||
                      localStorage.getItem("universal_3d_ebook_active_id_v3");
     if (raw) {
@@ -1655,7 +1658,6 @@ function renderShelfList() {
   const listEl = document.getElementById("shelf-list");
   listEl.innerHTML = "";
 
-  // 更新分類頁籤數量
   const ebookCount = library.filter(b => (b.kind || "ebook") === "ebook").length;
   const albumCount = library.filter(b => b.kind === "album").length;
   document.querySelectorAll("#shelf-tabs .shelf-tab-btn").forEach(btn => {
@@ -1896,7 +1898,6 @@ bookCard.addEventListener("wheel", (e) => {
   applyTransform(true);
 }, { passive: false });
 
-// 匯出與雲端硬碟分享彈窗
 const exportModal = document.getElementById("export-modal");
 document.getElementById("export-btn").addEventListener("click", () => {
   if (currentBook.pages.length === 0) {
@@ -1928,7 +1929,6 @@ function buildExportHtmlBlob(readerOnlyMode) {
 
   const docHtml = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
   const serializedBook = JSON.stringify(currentBook).replace(/<\/script/gi, "<\\/script");
-  // 若匯出完整工作站版，連同書櫃中的雲端連結書目（不含大圖以控制體積）一併保留
   const lightLibrary = library.map(b => ({
     id: b.id,
     kind: b.kind || "ebook",
@@ -2017,7 +2017,6 @@ document.getElementById("do-share-reader-btn").addEventListener("click", () => e
 document.getElementById("do-export-studio-btn").addEventListener("click", () => executeExportHtml(false, false));
 document.getElementById("do-share-studio-btn").addEventListener("click", () => executeExportHtml(false, true));
 
-// 書櫃清單匯出與匯入 (.json)
 document.getElementById("export-json-btn").addEventListener("click", () => {
   const blob = new Blob([JSON.stringify(library)], { type: "application/json;charset=utf-8" });
   const url = URL.createObjectURL(blob);
@@ -2172,7 +2171,6 @@ document.getElementById("new-album-btn").addEventListener("click", () => {
   openBookModal();
 });
 
-// 直接登錄雲端硬碟連結彈窗
 const cloudEntryModal = document.getElementById("cloud-entry-modal");
 document.getElementById("add-cloud-entry-btn").addEventListener("click", () => {
   document.getElementById("ce-kind").value = "ebook";
