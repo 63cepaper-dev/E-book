@@ -34,7 +34,6 @@
     font-family: inherit;
   }
 
-  /* 純閱讀模式隱藏所有編輯與製書按鈕 */
   body.reader-only .edit-only {
     display: none !important;
   }
@@ -112,11 +111,6 @@
     background: rgba(244, 114, 182, 0.2);
     color: #f9a8d4;
     border-color: rgba(244, 114, 182, 0.45);
-  }
-  .badge.cloud-badge {
-    background: rgba(16, 185, 129, 0.2);
-    color: #6ee7b7;
-    border-color: rgba(16, 185, 129, 0.45);
   }
   .toolbar-group {
     display: flex;
@@ -499,7 +493,6 @@
     border-color: #38bdf8;
   }
 
-  /* 匯出模式卡片選擇 */
   .export-option-card {
     background: #1e293b;
     border: 1.5px solid rgba(148, 163, 184, 0.35);
@@ -541,7 +534,6 @@
     padding: 8px 10px;
   }
 
-  /* 雲端硬碟連結登錄區 */
   .cloud-link-box {
     background: rgba(16, 185, 129, 0.1);
     border: 1px solid rgba(52, 211, 153, 0.45);
@@ -579,7 +571,21 @@
     font-size: 13px;
   }
 
-  /* 書櫃分類頁籤與列表 */
+  .publish-shelf-box {
+    background: rgba(2, 132, 199, 0.14);
+    border: 1px solid rgba(56, 189, 248, 0.45);
+    border-radius: 10px;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .publish-shelf-box p {
+    font-size: 12px;
+    color: #bae6fd;
+    line-height: 1.55;
+  }
+
   .shelf-tabs {
     display: flex;
     gap: 6px;
@@ -826,7 +832,7 @@
           <div style="font-size:40px;">📸 ➔ 📖 / 🖼️</div>
           <h2 id="guide-book-heading">3D 互動電子書與電子相簿工作站</h2>
           <p>
-            可拍攝書頁製成<strong>「📖 互動電子書」</strong>，或上傳活動照片製成<strong>「🖼️ 3D 翻頁電子相簿」</strong>；完成後存入各自 Google 雲端硬碟並貼上分享連結至<strong>「📚 我的書櫃」</strong>，就能隨時點開線上瀏覽與分享！
+            可拍攝書頁製成<strong>「📖 互動電子書」</strong>，或上傳活動照片製成<strong>「🖼️ 3D 翻頁電子相簿」</strong>；完成後存入各自 Google 雲端硬碟並貼上分享連結至<strong>「📚 我的書櫃」</strong>，就能隨時點開瀏覽與分享！
           </p>
           <div class="toolbar-group edit-only" style="justify-content:center;margin-top:4px;">
             <label class="btn-label primary" for="file-input" style="padding:9px 16px;font-size:14px;">
@@ -997,7 +1003,7 @@
   </div>
 </div>
 
-<!-- 我的書櫃（分為「電子書」與「電子相簿」兩類，支援雲端連結管理） -->
+<!-- 我的書櫃（做法 2：內建公開書單 + 一鍵匯出含最新公開書櫃的 index.html） -->
 <div class="modal-backdrop" id="shelf-modal">
   <div class="modal-box">
     <div class="modal-header">
@@ -1008,22 +1014,28 @@
     <div class="toolbar-group edit-only">
       <button id="new-ebook-btn" class="primary">＋ 新增電子書</button>
       <button id="new-album-btn" class="success">＋ 新增電子相簿</button>
-      <button id="add-cloud-entry-btn" title="直接新增一筆他人或自己已上傳雲端硬碟的書/相簿連結">☁️ 登錄雲端連結</button>
+      <button id="add-cloud-entry-btn" title="新增一筆已上傳雲端硬碟的書/相簿連結">☁️ 登錄雲端連結</button>
     </div>
 
-    <div class="toolbar-group edit-only">
-      <button id="export-json-btn" title="匯出整份書櫃與雲端連結清單備份檔">📤 匯出書櫃清單(.json)</button>
-      <label class="btn-label" for="import-json-input" title="匯入他人的書櫃清單或還原備份">
-        📥 匯入書櫃清單(.json)
-      </label>
-      <input type="file" id="import-json-input" accept=".json,application/json" style="display:none">
+    <!-- 做法 2 核心功能：一鍵匯出內建完整書櫃清單的 index.html，發布後所有人打開直接看到全部書單 -->
+    <div class="publish-shelf-box edit-only">
+      <p>
+        <strong>📢 公開書櫃發布（免讓別人手動匯入 .json）：</strong>整理好書櫃裡的「電子書」、「電子相簿」與雲端連結後，點下方按鈕下載新版 <code>index.html</code> 並覆蓋您的公開網頁，所有人點開網址就能直接看到完整書櫃！
+      </p>
+      <div class="toolbar-group">
+        <button id="export-public-portal-btn" class="primary">🌐 匯出含最新書櫃的 index.html（全網同步）</button>
+        <button id="export-json-btn" title="匯出純書單備份檔 (.json)">📤 匯出(.json)</button>
+        <label class="btn-label" for="import-json-input" title="匯入書單備份 (.json)">
+          📥 匯入(.json)
+        </label>
+        <input type="file" id="import-json-input" accept=".json,application/json" style="display:none">
+      </div>
     </div>
 
     <div style="background:rgba(16,185,129,0.12);border:1px solid rgba(52,211,153,0.35);border-radius:8px;padding:8px 11px;font-size:12px;color:#a7f3d0;line-height:1.55;">
       💡 點擊連結看到空白頁時，點擊右上角 ⋮ 或「開啟方式」並選擇 Chrome，即可看到完整的電子書畫面與頁數。
     </div>
 
-    <!-- 書櫃分類篩選頁籤 -->
     <div class="shelf-tabs" id="shelf-tabs">
       <button class="shelf-tab-btn active" data-kind="all">📚 全部館藏</button>
       <button class="shelf-tab-btn" data-kind="ebook">📖 電子書</button>
@@ -1073,11 +1085,14 @@
 </div>
 
 <script>
+// 做法 2：內建公開書櫃清單（點擊「🌐 匯出含最新書櫃的 index.html」會自動把所有書目與雲端連結寫入此處）
+const PUBLIC_SHELF_DATA = /*__PUBLIC_SHELF__*/ [] /*__END_PUBLIC_SHELF__*/;
 const EMBEDDED_BOOK = /*__EMBEDDED_BOOK__*/ null /*__END_EMBEDDED_BOOK__*/;
-const EMBEDDED_LIBRARY = /*__EMBEDDED_LIBRARY__*/ null /*__END_EMBEDDED_LIBRARY__*/;
 const EMBEDDED_READER_ONLY = /*__READER_ONLY__*/ false /*__END_READER_ONLY__*/;
-const STORAGE_KEY_BOOKS = "universal_3d_ebook_library_v6";
-const STORAGE_KEY_ACTIVE_ID = "universal_3d_ebook_active_id_v6";
+
+// 固定書櫃儲存鍵：每次更新自動向上合併舊書櫃與雲端連結，不因改版清空
+const STORAGE_KEY_BOOKS = "universal_3d_ebook_library_stable";
+const STORAGE_KEY_ACTIVE_ID = "universal_3d_ebook_active_id_stable";
 
 const QUALITY_PRESETS = {
   hd: { maxSide: 2000, quality: 0.86, label: "高畫質投影" },
@@ -1156,11 +1171,42 @@ function estimateBookSizeMB(book) {
 }
 
 function normalizeBookItem(b) {
+  if (!b.id) b.id = generateId();
   if (!b.kind) b.kind = "ebook";
   if (typeof b.cloudUrl !== "string") b.cloudUrl = "";
   if (!b.qualityPreset) b.qualityPreset = "hd";
+  if (!b.layout) b.layout = b.kind === "album" ? "single" : "spread";
   if (!Array.isArray(b.pages)) b.pages = [];
+  if (!b.updatedAt) b.updatedAt = Date.now();
   return b;
+}
+
+function mergeBooksIntoLibrary(incomingList) {
+  if (!Array.isArray(incomingList)) return;
+  const map = new Map();
+  library.forEach(b => map.set(b.id, normalizeBookItem(b)));
+
+  incomingList.forEach(raw => {
+    if (!raw || !raw.title) return;
+    const item = normalizeBookItem(raw);
+    const existing = map.get(item.id);
+    if (!existing) {
+      map.set(item.id, item);
+    } else {
+      if ((!item.pages || item.pages.length === 0) && existing.pages && existing.pages.length > 0) {
+        item.pages = existing.pages;
+      }
+      if (!item.cloudUrl && existing.cloudUrl) {
+        item.cloudUrl = existing.cloudUrl;
+      }
+      if (!item.subtitle && existing.subtitle) {
+        item.subtitle = existing.subtitle;
+      }
+      map.set(item.id, item);
+    }
+  });
+
+  library = Array.from(map.values()).sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
 }
 
 function applyReaderModeState() {
@@ -1176,50 +1222,58 @@ function applyReaderModeState() {
 function initApp() {
   applyReaderModeState();
 
-  if (EMBEDDED_BOOK && Array.isArray(EMBEDDED_BOOK.pages)) {
-    currentBook = normalizeBookItem(EMBEDDED_BOOK);
-    if (Array.isArray(EMBEDDED_LIBRARY) && EMBEDDED_LIBRARY.length > 0) {
-      library = EMBEDDED_LIBRARY.map(normalizeBookItem);
-      if (!library.some(b => b.id === currentBook.id)) {
-        library.unshift(currentBook);
-      }
-    } else {
-      library = [currentBook];
-    }
-    return;
+  // 1. 先載入內建公開書櫃清單（讓任何人點開網址就直接看到完整書單）
+  if (Array.isArray(PUBLIC_SHELF_DATA) && PUBLIC_SHELF_DATA.length > 0) {
+    mergeBooksIntoLibrary(PUBLIC_SHELF_DATA);
   }
 
+  // 2. 再自動合併各版本本機快取中的書籍與雲端連結
+  const legacyKeys = [
+    "universal_3d_ebook_library_v6",
+    "universal_3d_ebook_library_v5",
+    "universal_3d_ebook_library_v4",
+    "universal_3d_ebook_library_v3"
+  ];
+
   try {
-    const raw = localStorage.getItem(STORAGE_KEY_BOOKS) ||
-                localStorage.getItem("universal_3d_ebook_library_v5") ||
-                localStorage.getItem("universal_3d_ebook_library_v4") ||
-                localStorage.getItem("universal_3d_ebook_library_v3");
-    const activeId = localStorage.getItem(STORAGE_KEY_ACTIVE_ID) ||
-                     localStorage.getItem("universal_3d_ebook_active_id_v5") ||
-                     localStorage.getItem("universal_3d_ebook_active_id_v4") ||
-                     localStorage.getItem("universal_3d_ebook_active_id_v3");
-    if (raw) {
-      const parsed = JSON.parse(raw);
-      if (Array.isArray(parsed) && parsed.length > 0) {
-        library = parsed.map(normalizeBookItem);
-        currentBook = library.find(b => b.id === activeId) || library[0];
-        return;
+    const stableRaw = localStorage.getItem(STORAGE_KEY_BOOKS);
+    if (stableRaw) {
+      const parsed = JSON.parse(stableRaw);
+      if (Array.isArray(parsed)) mergeBooksIntoLibrary(parsed);
+    }
+    for (const k of legacyKeys) {
+      const oldRaw = localStorage.getItem(k);
+      if (oldRaw) {
+        const oldParsed = JSON.parse(oldRaw);
+        if (Array.isArray(oldParsed)) mergeBooksIntoLibrary(oldParsed);
       }
     }
   } catch (e) {}
 
-  currentBook = createEmptyBook("我的 3D 互動電子書", "", "ebook");
-  library = [currentBook];
+  if (EMBEDDED_BOOK && Array.isArray(EMBEDDED_BOOK.pages)) {
+    currentBook = normalizeBookItem(EMBEDDED_BOOK);
+    mergeBooksIntoLibrary([currentBook]);
+    return;
+  }
+
+  let activeId = "";
+  try {
+    activeId = localStorage.getItem(STORAGE_KEY_ACTIVE_ID) || "";
+  } catch (e) {}
+
+  if (library.length > 0) {
+    currentBook = library.find(b => b.id === activeId) || library[0];
+  } else {
+    currentBook = createEmptyBook("我的 3D 互動電子書", "", "ebook");
+    library = [currentBook];
+  }
   saveLibraryToLocal(true);
 }
 
 function saveLibraryToLocal(silent = false) {
-  if (EMBEDDED_BOOK || isReaderOnly) return;
+  if (isReaderOnly) return;
   currentBook.updatedAt = Date.now();
-  const idx = library.findIndex(b => b.id === currentBook.id);
-  if (idx >= 0) library[idx] = currentBook;
-  else library.unshift(currentBook);
-
+  mergeBooksIntoLibrary([currentBook]);
   try {
     localStorage.setItem(STORAGE_KEY_BOOKS, JSON.stringify(library));
     localStorage.setItem(STORAGE_KEY_ACTIVE_ID, currentBook.id);
@@ -1709,7 +1763,7 @@ function renderShelfList() {
           </strong>
           <span>
             ${book.subtitle || "未填寫備註"} ・
-            ${hasPages ? `本機已載入 ${book.pages.length} ${isAlbum ? "張" : "頁"}（約 ${mb} MB）` : "雲端連結書目（未佔本機容量）"}
+            ${hasPages ? `本機已載入 ${book.pages.length} ${isAlbum ? "張" : "頁"}（約 ${mb} MB）` : "雲端連結書目"}
           </span>
         </div>
         <div class="toolbar-group">
@@ -1738,7 +1792,8 @@ function renderShelfList() {
           const copy = JSON.parse(JSON.stringify(book));
           copy.id = generateId();
           copy.title = book.title + " (複本)";
-          library.unshift(copy);
+          copy.updatedAt = Date.now();
+          mergeBooksIntoLibrary([copy]);
           currentBook = copy;
           currentIndex = 0;
           saveLibraryToLocal(false);
@@ -1746,12 +1801,16 @@ function renderShelfList() {
           renderShelfList();
           showToast(`📋 已複製《${copy.title}》`);
         } else if (act === "remove") {
-          library = library.filter(b => b.id !== book.id);
-          if (currentBook.id === book.id) {
+          const targetId = book.id;
+          library = library.filter(b => b.id !== targetId);
+          if (currentBook.id === targetId) {
             currentBook = library[0];
             currentIndex = 0;
           }
-          saveLibraryToLocal(true);
+          try {
+            localStorage.setItem(STORAGE_KEY_BOOKS, JSON.stringify(library));
+            localStorage.setItem(STORAGE_KEY_ACTIVE_ID, currentBook.id);
+          } catch (e) {}
           updateUI();
           renderShelfList();
           showToast("🗑️ 已從書櫃移除");
@@ -1923,36 +1982,69 @@ document.getElementById("save-export-cloud-url-btn").addEventListener("click", (
   showToast(urlVal ? "✅ 已將雲端硬碟連結登錄至書櫃！" : "已清除雲端硬碟連結");
 });
 
+// 做法 2 核心：一鍵匯出內建完整書櫃清單的 index.html（不含多餘大圖以確保體積輕巧，覆蓋公開網頁後所有人打開書櫃直接看到全部書目與雲端連結）
+document.getElementById("export-public-portal-btn").addEventListener("click", () => {
+  document.getElementById("drawer").classList.remove("open");
+  document.querySelectorAll(".modal-backdrop").forEach(m => m.classList.remove("open"));
+
+  setTimeout(() => {
+    const publicShelfPayload = library.map(b => ({
+      id: b.id,
+      kind: b.kind || "ebook",
+      title: b.title,
+      subtitle: b.subtitle || "",
+      cloudUrl: b.cloudUrl || "",
+      layout: b.layout || (b.kind === "album" ? "single" : "spread"),
+      qualityPreset: b.qualityPreset || "hd",
+      updatedAt: b.updatedAt || Date.now(),
+      pages: []
+    }));
+
+    const docHtml = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+    const serializedShelf = JSON.stringify(publicShelfPayload, null, 2).replace(/<\/script/gi, "<\\/script");
+    const shelfMarkerRegex = /\/\*__PUBLIC_SHELF__\*\/[\s\S]*?\/\*__END_PUBLIC_SHELF__\*\//;
+    const bookMarkerRegex = /\/\*__EMBEDDED_BOOK__\*\/[\s\S]*?\/\*__END_EMBEDDED_BOOK__\*\//;
+    const modeMarkerRegex = /\/\*__READER_ONLY__\*\/[\s\S]*?\/\*__END_READER_ONLY__\*\//;
+
+    let finalHtml = docHtml.replace(
+      shelfMarkerRegex,
+      `/*__PUBLIC_SHELF__*/ ${serializedShelf} /*__END_PUBLIC_SHELF__*/`
+    );
+    finalHtml = finalHtml.replace(
+      bookMarkerRegex,
+      `/*__EMBEDDED_BOOK__*/ null /*__END_EMBEDDED_BOOK__*/`
+    );
+    finalHtml = finalHtml.replace(
+      modeMarkerRegex,
+      `/*__READER_ONLY__*/ false /*__END_READER_ONLY__*/`
+    );
+
+    const blob = new Blob([finalHtml], { type: "text/html;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "index.html";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+    showToast(`🌐 已匯出含最新 ${publicShelfPayload.length} 筆書櫃的 index.html，覆蓋公開網頁即可全網同步！`);
+  }, 120);
+});
+
 function buildExportHtmlBlob(readerOnlyMode) {
   document.getElementById("drawer").classList.remove("open");
   document.querySelectorAll(".modal-backdrop").forEach(m => m.classList.remove("open"));
 
   const docHtml = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
   const serializedBook = JSON.stringify(currentBook).replace(/<\/script/gi, "<\\/script");
-  const lightLibrary = library.map(b => ({
-    id: b.id,
-    kind: b.kind || "ebook",
-    title: b.title,
-    subtitle: b.subtitle || "",
-    cloudUrl: b.cloudUrl || "",
-    layout: b.layout || "spread",
-    qualityPreset: b.qualityPreset || "hd",
-    updatedAt: b.updatedAt || Date.now(),
-    pages: b.id === currentBook.id ? b.pages : []
-  }));
-  const serializedLib = JSON.stringify(lightLibrary).replace(/<\/script/gi, "<\\/script");
 
   const bookMarkerRegex = /\/\*__EMBEDDED_BOOK__\*\/[\s\S]*?\/\*__END_EMBEDDED_BOOK__\*\//;
-  const libMarkerRegex = /\/\*__EMBEDDED_LIBRARY__\*\/[\s\S]*?\/\*__END_EMBEDDED_LIBRARY__\*\//;
   const modeMarkerRegex = /\/\*__READER_ONLY__\*\/[\s\S]*?\/\*__END_READER_ONLY__\*\//;
 
   let finalHtml = docHtml.replace(
     bookMarkerRegex,
     `/*__EMBEDDED_BOOK__*/ ${serializedBook} /*__END_EMBEDDED_BOOK__*/`
-  );
-  finalHtml = finalHtml.replace(
-    libMarkerRegex,
-    `/*__EMBEDDED_LIBRARY__*/ ${serializedLib} /*__END_EMBEDDED_LIBRARY__*/`
   );
   finalHtml = finalHtml.replace(
     modeMarkerRegex,
@@ -2038,22 +2130,14 @@ document.getElementById("import-json-input").addEventListener("change", function
     try {
       const imported = JSON.parse(reader.result);
       if (Array.isArray(imported)) {
-        let added = 0;
-        imported.forEach(item => {
-          if (item && item.title) {
-            const normalized = normalizeBookItem(item);
-            normalized.id = generateId();
-            library.unshift(normalized);
-            added++;
-          }
-        });
+        mergeBooksIntoLibrary(imported);
         saveLibraryToLocal(false);
         renderShelfList();
-        showToast(`📥 已匯入 ${added} 筆書櫃館藏！`);
+        showToast(`📥 已合併匯入書櫃清單！`);
       } else if (imported && Array.isArray(imported.pages)) {
         const normalized = normalizeBookItem(imported);
         normalized.id = generateId();
-        library.unshift(normalized);
+        mergeBooksIntoLibrary([normalized]);
         currentBook = normalized;
         currentIndex = 0;
         saveLibraryToLocal(false);
@@ -2147,7 +2231,7 @@ document.getElementById("close-shelf-modal").addEventListener("click", () => {
 
 document.getElementById("new-ebook-btn").addEventListener("click", () => {
   const newBook = createEmptyBook(`新電子書 #${library.length + 1}`, "", "ebook");
-  library.unshift(newBook);
+  mergeBooksIntoLibrary([newBook]);
   currentBook = newBook;
   currentIndex = 0;
   resetZoom(true);
@@ -2160,7 +2244,7 @@ document.getElementById("new-ebook-btn").addEventListener("click", () => {
 
 document.getElementById("new-album-btn").addEventListener("click", () => {
   const newAlbum = createEmptyBook(`新電子相簿 #${library.length + 1}`, "", "album");
-  library.unshift(newAlbum);
+  mergeBooksIntoLibrary([newAlbum]);
   currentBook = newAlbum;
   currentIndex = 0;
   resetZoom(true);
@@ -2194,7 +2278,7 @@ document.getElementById("save-cloud-entry-btn").addEventListener("click", () => 
   }
   const entry = createEmptyBook(title, sub, kind);
   entry.cloudUrl = url;
-  library.unshift(entry);
+  mergeBooksIntoLibrary([entry]);
   saveLibraryToLocal(true);
   renderShelfList();
   cloudEntryModal.classList.remove("open");
