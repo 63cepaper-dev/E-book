@@ -1,1889 +1,2908 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
+<html lang="zh-Hant"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwODU3Nzk2MzM3MTAxOTU4MTM3NSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiI5NGI5ZTY5Y2Q4MjQ2OTZmNzk3M2NkMTQ0MGMyZTFmNC1pbmRleC5odG1sLTkyNiJ9LCJleHAiOjE3OTU5OTk4NjAsImlhdCI6MTc5NTk5NjI2MCwiYWxnIjoiUlMyNTYifQ.S54fL4EB3U3XXR2B69nnZ-mtn8v4lideCt9Q6iuWUGK7nUNZ40GMEpU6DClOqSRss3OZIz8HqDarU7B8V7TVKdq1K9C_qNpnBySTpoE0RIG5Ap19fYfTZ4mJD64IrOqH5zStIXOAoL9Xz_sfdM_vam9SKCpNZ_ThF9g8HhkvO3v7lEPkw-VuAVqq2xlM77ifTZA4hAGmaOav1fmrgCG2e1_W4YPaqedO5NFvXp3h9rRwJ3JZvmRrgYMlj9PxcZiw_Cds2Dsnkb0s_wZdi-WHfJ24CfrXsp7pEX3AxrYiCiBgB18PshrwtdHzU2BgJpImUAMonv3ZfE-DrEpFDjIWew","94b9e69cd824696f7973cd1440c2e1f4-index.html-926")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>3D 互動電子書拍照製作工作站</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>蔡倫AI - 現代版蔡倫・AI 數位造紙工坊</title>
+<!-- 引入 Google Fonts 古典書法楷體字型 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&amp;family=Noto+Serif+TC:wght@700;900&amp;display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg-dark: #0f172a;
-    --panel-bg: rgba(15, 23, 42, 0.94);
-    --accent: #38bdf8;
-    --accent-hover: #0284c7;
-    --text-main: #f8fafc;
-    --text-muted: #94a3b8;
-    --border-subtle: rgba(148, 163, 184, 0.25);
+    --paper-bg: #f6f1e7;
+    --paper-card: #fcf9f2;
+    --paper-deep: #ece2cf;
+    --paper-edge: #dfd2bc;
+    --wood-dark: #5c3d28;
+    --wood-mid: #8c5a32;
+    --wood-light: #ad7b54;
+    --ink-main: #231f20;
+    --ink-sub: #4a4643;
+    --ink-muted: #75706c;
+    --cinnabar: #b82924;
+    --cinnabar-dark: #8e1e19;
+    --cinnabar-tint: rgba(184, 41, 36, 0.09);
+    --bamboo-green: #4a6b53;
+    --bamboo-dark: #344f3c;
+    --bamboo-tint: rgba(74, 107, 83, 0.11);
+    --gold-accent: #b38942;
+    --shadow-soft: 0 8px 24px rgba(38, 28, 18, 0.08);
+    --shadow-hover: 0 16px 36px rgba(38, 28, 18, 0.15);
+    --calligraphy-font: "LXGW WenKai TC", "BiauKai", "DFKai-SB", "標楷體", "KaiTi", "Noto Serif TC", serif;
   }
+
   * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
     -webkit-tap-highlight-color: transparent;
   }
-  html, body {
-    width: 100%;
-    height: 100%;
-    overflow: hidden;
-    background: radial-gradient(circle at center, #1e293b 0%, #090d16 100%);
-    color: var(--text-main);
+
+  /* 古法宣紙纖維與雲紋底圖 */
+  body {
+    background-color: var(--paper-bg);
+    background-image:
+      radial-gradient(rgba(179, 137, 66, 0.09) 1px, transparent 0),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260'%3E%3Cg fill='none' stroke='%23917e63' stroke-opacity='0.12' stroke-width='0.9'%3E%3Cpath d='M14 38c22-8 40 10 62 2M158 22c18 11 34-6 56 6M32 136c26 5 46-12 70-3M142 174c24-10 48 8 74-4M74 226c30-6 52 11 82 2'/%3E%3Cpath d='M95 55q12-10 24 0t24 0' stroke-opacity='0.07'/%3E%3Cpath d='M18 195q14-9 28 0t28 0' stroke-opacity='0.07'/%3E%3Ccircle cx='52' cy='76' r='0.9' fill='%238c765a' fill-opacity='0.18'/%3E%3Ccircle cx='206' cy='108' r='1.1' fill='%238c765a' fill-opacity='0.16'/%3E%3Ccircle cx='112' cy='192' r='0.8' fill='%238c765a' fill-opacity='0.18'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 32px 32px, 260px 260px;
+    color: var(--ink-main);
+    font-family: "Noto Serif TC", "PMingLiU", "PingFang TC", "Microsoft JhengHei", serif;
+    line-height: 1.65;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .sans {
     font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif;
-    user-select: none;
-  }
-  input, textarea, select {
-    user-select: text;
-    font-family: inherit;
   }
 
-  /* 純閱讀模式隱藏所有編輯與製書按鈕 */
-  body.reader-only .edit-only {
-    display: none !important;
-  }
-  body.reader-only .book-title-btn {
-    cursor: default;
-    border-color: rgba(148, 163, 184, 0.25);
-    background: rgba(30, 41, 59, 0.65);
-  }
-  body.reader-only .book-title-btn:hover {
-    border-color: rgba(148, 163, 184, 0.25);
-    background: rgba(30, 41, 59, 0.65);
-  }
-
-  #topbar {
-    position: fixed;
-    top: env(safe-area-inset-top, 0);
-    left: 0;
-    right: 0;
-    min-height: 54px;
-    padding: 6px 12px;
-    background: var(--panel-bg);
-    backdrop-filter: blur(10px);
-    border-bottom: 1px solid var(--border-subtle);
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 6px;
-    z-index: 100;
-    transition: transform 0.3s ease, opacity 0.3s ease;
-  }
-  #topbar.hidden-bar {
-    transform: translateY(-110%);
-    opacity: 0;
-    pointer-events: none;
-  }
-  .brand-area {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    min-width: 0;
-    flex-wrap: wrap;
-  }
-  .book-title-btn {
-    background: rgba(30, 41, 59, 0.9);
-    border: 1px solid rgba(56, 189, 248, 0.45);
-    color: #e0f2fe;
-    font-size: 14px;
-    font-weight: 700;
-    padding: 5px 10px;
-    border-radius: 8px;
-    max-width: 230px;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-  }
-  .book-title-btn:hover {
-    border-color: #38bdf8;
-    background: rgba(2, 132, 199, 0.25);
-  }
-  .badge {
-    font-size: 11px;
-    padding: 2px 7px;
-    border-radius: 999px;
-    background: rgba(56, 189, 248, 0.2);
-    color: #7dd3fc;
-    border: 1px solid rgba(56, 189, 248, 0.4);
-    white-space: nowrap;
-  }
-  .toolbar-group {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 5px;
-  }
-  button, .btn-label {
-    appearance: none;
-    border: 1px solid var(--border-subtle);
-    background: rgba(30, 41, 59, 0.88);
-    color: var(--text-main);
-    padding: 5px 10px;
-    border-radius: 8px;
-    font-size: 12.5px;
-    font-weight: 600;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    transition: all 0.18s ease;
-    white-space: nowrap;
-  }
-  button:hover, .btn-label:hover {
-    background: rgba(51, 65, 85, 0.95);
-    border-color: var(--accent);
-  }
-  button:active, .btn-label:active {
-    transform: scale(0.97);
-  }
-  button.primary, .btn-label.primary {
-    background: linear-gradient(135deg, #0284c7, #2563eb);
-    border-color: #38bdf8;
-    color: #fff;
-  }
-  button.success {
-    background: linear-gradient(135deg, #059669, #10b981);
-    border-color: #34d399;
-    color: #fff;
-  }
-  button.warn {
-    background: rgba(180, 83, 9, 0.85);
-    border-color: rgba(251, 191, 36, 0.5);
-    color: #fef3c7;
-  }
-  button.danger {
-    background: rgba(185, 28, 28, 0.78);
-    border-color: rgba(248, 113, 113, 0.5);
-  }
-  button.active-toggle {
-    background: rgba(56, 189, 248, 0.28);
-    border-color: #38bdf8;
-    color: #bae6fd;
-  }
-
-  #stage {
-    position: fixed;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 108px 46px 56px 46px;
-    perspective: 2400px;
-    overflow: hidden;
-  }
-  body.reader-only #stage {
-    padding-top: 72px;
-  }
-  body.clean-mode #stage {
-    padding: 12px 16px;
-  }
-
-  #book-wrapper {
-    position: relative;
-    width: 100%;
-    height: 100%;
-    max-width: 1480px;
-    max-height: 860px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    transform-style: preserve-3d;
-  }
-
-  #book-card {
-    position: relative;
-    width: 100%;
-    height: 100%;
-    background: #111827;
-    border-radius: 10px;
-    box-shadow:
-      0 25px 60px rgba(0, 0, 0, 0.75),
-      0 0 0 1px rgba(255, 255, 255, 0.08),
-      inset 0 0 30px rgba(0, 0, 0, 0.5);
-    overflow: hidden;
-    transform-style: preserve-3d;
-    cursor: zoom-in;
-  }
-  #book-card.zoomed { cursor: grab; }
-  #book-card.zoomed:active { cursor: grabbing; }
-
-  #spine-shadow {
-    position: absolute;
+  /* 1. 頂部卷軸導覽列 */
+  .top-bar {
+    background: rgba(252, 249, 242, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1.5px solid var(--paper-edge);
+    position: sticky;
     top: 0;
-    bottom: 0;
-    left: 50%;
-    width: 44px;
-    transform: translateX(-50%);
-    background: linear-gradient(
-      90deg,
-      rgba(0,0,0,0) 0%,
-      rgba(0,0,0,0.22) 38%,
-      rgba(0,0,0,0.48) 50%,
-      rgba(0,0,0,0.22) 62%,
-      rgba(0,0,0,0) 100%
-    );
-    pointer-events: none;
-    z-index: 15;
-    transition: opacity 0.25s;
+    z-index: 90;
+    padding: 9px 16px;
+    box-shadow: 0 2px 12px rgba(45, 34, 20, 0.05);
   }
-  body.single-layout #spine-shadow {
-    opacity: 0;
+  .top-bar-inner {
+    max-width: 1260px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 10px;
   }
-
-  #page-viewport {
-    width: 100%;
-    height: 100%;
+  .header-left {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+  }
+  .header-center {
     display: flex;
     align-items: center;
     justify-content: center;
-    transform-origin: center center;
-    transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
   }
-  #page-viewport.no-transition {
-    transition: none !important;
+  .header-right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
   }
 
-  #current-image {
+  /* 左側紅白膠囊徽章 epaper-dev */
+  .seal-mini {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    color: var(--cinnabar);
+    border: 1.5px solid rgba(184, 41, 36, 0.5);
+    font-size: 12.5px;
+    font-weight: 800;
+    padding: 4px 12px;
+    border-radius: 999px;
+    letter-spacing: 0.5px;
+    font-family: "Microsoft JhengHei", sans-serif;
+    box-shadow: 0 2px 6px rgba(184, 41, 36, 0.08);
+    white-space: nowrap;
+  }
+
+  /* 中央 2x2 硃砂書法印章：「蔡A / 倫I」無小數點、微傾 */
+  .cailun-ai-stamp {
+    display: inline-grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    width: 54px;
+    height: 54px;
+    background: linear-gradient(145deg, #c7302a, #9c1d18);
+    color: #fffaf3;
+    border: 1.5px solid #7f1713;
+    border-radius: 9px;
+    padding: 4px;
+    box-shadow:
+      0 4px 12px rgba(184, 41, 36, 0.3),
+      inset 0 0 0 1.5px rgba(255, 250, 243, 0.7);
+    transform: rotate(-3deg);
+    flex-shrink: 0;
+    user-select: none;
+    font-family: var(--calligraphy-font);
+  }
+  .cailun-ai-stamp span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.25);
+  }
+  .cailun-ai-stamp span.latin-glyph {
+    font-family: var(--calligraphy-font);
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0;
+  }
+
+  /* 通用古風按鈕 */
+  .btn {
+    appearance: none;
+    border: 1px solid var(--paper-edge);
+    background: var(--paper-card);
+    color: var(--ink-main);
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    font-family: "Microsoft JhengHei", "PingFang TC", sans-serif;
+    white-space: nowrap;
+  }
+  .btn:hover {
+    border-color: var(--bamboo-green);
+    color: var(--bamboo-dark);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(74, 107, 83, 0.16);
+  }
+  .btn:active { transform: translateY(0); }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--bamboo-green), var(--bamboo-dark));
+    border-color: var(--bamboo-dark);
+    color: #fff;
+  }
+  .btn-primary:hover {
+    background: var(--bamboo-dark);
+    color: #fff;
+  }
+  .btn-cinnabar {
+    background: linear-gradient(135deg, var(--cinnabar), var(--cinnabar-dark));
+    border-color: var(--cinnabar-dark);
+    color: #fffaf3;
+  }
+  .btn-cinnabar:hover {
+    background: var(--cinnabar-dark);
+    color: #fff;
+  }
+  .btn-sm {
+    padding: 6px 12px;
+    font-size: 12.5px;
+  }
+
+  /* 2. Hero 頁首：古法造紙橫幅 + 書法對聯標語 */
+  .hero {
+    max-width: 1260px;
+    margin: 18px auto 18px;
+    padding: 0 18px;
     width: 100%;
-    height: 100%;
-    object-fit: contain;
-    display: block;
-    pointer-events: none;
-    transition: filter 0.3s ease;
   }
-  .enhance-on #current-image,
-  .enhance-on .flip-face img {
-    filter: contrast(1.14) saturate(1.12) brightness(0.96);
+  .hero-scroll {
+    background: linear-gradient(180deg, #fcf9f2 0%, #f5ede0 100%);
+    border: 1.5px solid #d8c8ae;
+    border-radius: 16px;
+    box-shadow: var(--shadow-soft);
+    position: relative;
+    overflow: hidden;
   }
 
-  #empty-guide {
+  .scroll-roller {
+    height: 11px;
+    background: linear-gradient(90deg, var(--wood-dark) 0%, var(--wood-light) 15%, var(--wood-mid) 50%, var(--wood-light) 85%, var(--wood-dark) 100%);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.25);
+  }
+  .scroll-roller.bottom {
+    border-bottom: none;
+    border-top: 1px solid rgba(0, 0, 0, 0.25);
+  }
+
+  /* 四角傳統回紋邊框裝飾 */
+  .corner-ornament {
     position: absolute;
-    inset: 0;
-    display: none;
+    width: 28px;
+    height: 28px;
+    pointer-events: none;
+    opacity: 0.42;
+    z-index: 3;
+  }
+  .corner-ornament.tl { top: 15px; left: 10px; }
+  .corner-ornament.tr { top: 15px; right: 10px; transform: scaleX(-1); }
+  .corner-ornament.bl { bottom: 15px; left: 10px; transform: scaleY(-1); }
+  .corner-ornament.br { bottom: 15px; right: 10px; transform: scale(-1, -1); }
+
+  /* 蔡倫造紙工坊橫幅 SVG 插畫 */
+  .banner-illustration {
+    width: 100%;
+    background: linear-gradient(180deg, #efe5d3 0%, #f9f5ec 100%);
+    border-bottom: 1px solid var(--paper-edge);
+    position: relative;
+    overflow: hidden;
+  }
+  .banner-illustration svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 215px;
+  }
+
+  /* 橫幅下方書法對聯標語區：上下兩行獨立置中、絕不折行、等寬對齊 */
+  .hero-body {
+    padding: 22px 24px;
+    position: relative;
+    z-index: 2;
+    display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: 24px;
     text-align: center;
-    background: radial-gradient(circle at center, rgba(30, 58, 138, 0.35), rgba(15, 23, 42, 0.92));
-    z-index: 20;
+    gap: 8px;
+  }
+  .couplet-line {
+    font-family: var(--calligraphy-font);
+    font-size: clamp(21px, 4.2vw, 32px);
+    font-weight: 700;
+    color: var(--cinnabar);
+    letter-spacing: clamp(3px, 0.8vw, 7px);
+    padding-left: clamp(3px, 0.8vw, 7px); /* 平衡最後一字的 letter-spacing 達成視覺絕對置中 */
+    line-height: 1.45;
+    white-space: nowrap;
+    text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85);
+  }
+  .couplet-line .en-ai {
+    letter-spacing: 1.5px;
+    margin: 0 4px 0 1px;
+    font-weight: 700;
+  }
+
+  /* 3. 搜尋與分類篩選列 */
+  .controls-section {
+    max-width: 1260px;
+    margin: 0 auto 20px;
+    padding: 0 18px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .search-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .search-box {
+    flex: 1;
+    min-width: 220px;
+    position: relative;
+  }
+  .search-box input {
+    width: 100%;
+    padding: 10px 14px 10px 40px;
+    border-radius: 10px;
+    border: 1.5px solid #d5c5ab;
+    background: var(--paper-card);
+    color: var(--ink-main);
+    font-size: 14px;
+    font-family: "Microsoft JhengHei", sans-serif;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .search-box input:focus {
+    outline: none;
+    border-color: var(--bamboo-green);
+    box-shadow: 0 0 0 3px var(--bamboo-tint);
+  }
+  .search-icon {
+    position: absolute;
+    left: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 15px;
+    opacity: 0.7;
+    pointer-events: none;
+  }
+  .stats-pill {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink-sub);
+    background: var(--paper-card);
+    border: 1px solid #d5c5ab;
+    padding: 9px 14px;
+    border-radius: 10px;
+    font-family: "Microsoft JhengHei", sans-serif;
+    white-space: nowrap;
+  }
+
+  .category-tabs {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .tab-btn {
+    appearance: none;
+    border: 1px solid #d5c5ab;
+    background: var(--paper-card);
+    color: var(--ink-sub);
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    transition: all 0.2s ease;
+    font-family: "Microsoft JhengHei", sans-serif;
+  }
+  .tab-btn:hover {
+    border-color: var(--cinnabar);
+    color: var(--cinnabar);
+  }
+  .tab-btn.active {
+    background: var(--cinnabar);
+    border-color: var(--cinnabar);
+    color: #fffaf3;
+    box-shadow: 0 4px 12px rgba(184, 41, 36, 0.25);
+  }
+  .tab-count {
+    font-size: 11.5px;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background: rgba(35, 31, 32, 0.08);
+    color: inherit;
+  }
+  .tab-btn.active .tab-count {
+    background: rgba(255, 255, 255, 0.25);
+    color: #fff;
+  }
+
+  /* 4. 立軸書卷卡片網格 */
+  .main-grid-wrap {
+    max-width: 1260px;
+    margin: 0 auto 38px;
+    padding: 0 18px;
+    width: 100%;
+    flex: 1;
+  }
+  .apps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .app-card {
+    background: linear-gradient(180deg, #fcf9f2 0%, #f5ede0 100%);
+    border: 1px solid #d7c7ad;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  .app-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--gold-accent);
+  }
+
+  .card-roller-top,
+  .card-roller-bottom {
+    height: 8px;
+    background: linear-gradient(90deg, var(--wood-dark) 0%, var(--wood-light) 18%, var(--wood-mid) 50%, var(--wood-light) 82%, var(--wood-dark) 100%);
+  }
+  .card-roller-top { border-bottom: 1px solid rgba(0, 0, 0, 0.2); }
+  .card-roller-bottom { border-top: 1px solid rgba(0, 0, 0, 0.2); }
+
+  .card-watermark {
+    position: absolute;
+    top: 14px;
+    right: 12px;
+    width: 68px;
+    height: 68px;
+    opacity: 0.11;
+    pointer-events: none;
+    color: var(--bamboo-green);
+  }
+
+  .card-inner {
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
     gap: 14px;
   }
-  #empty-guide.visible {
-    display: flex;
-  }
-  .guide-card {
-    max-width: 560px;
-    background: rgba(15, 23, 42, 0.88);
-    border: 1.5px dashed #38bdf8;
-    border-radius: 16px;
-    padding: 22px 20px;
+  .card-top {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: 12px;
-    box-shadow: 0 12px 32px rgba(0,0,0,0.45);
+    gap: 10px;
   }
-  .guide-card h2 {
-    font-size: 20px;
-    color: #e0f2fe;
-  }
-  .guide-card p {
-    font-size: 13.5px;
-    line-height: 1.6;
-    color: #cbd5e1;
-  }
-
-  #flip-overlay {
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    z-index: 30;
-    perspective: 2400px;
-    display: none;
-  }
-  .flip-leaf {
-    position: absolute;
-    top: 0;
-    width: 50%;
-    height: 100%;
-    transform-style: preserve-3d;
-    transition: transform 0.68s cubic-bezier(0.32, 0.04, 0.22, 1);
-  }
-  .flip-leaf.right-half {
-    left: 50%;
-    transform-origin: left center;
-  }
-  .flip-leaf.left-half {
-    left: 0;
-    transform-origin: right center;
-  }
-  .flip-face {
-    position: absolute;
-    inset: 0;
-    backface-visibility: hidden;
-    overflow: hidden;
-    background: #0f172a;
-  }
-  .flip-face img {
-    position: absolute;
-    top: 0;
-    width: 200%;
-    height: 100%;
-    object-fit: contain;
-  }
-  .flip-leaf.right-half .flip-front img { left: -100%; }
-  .flip-leaf.right-half .flip-back { transform: rotateY(180deg); }
-  .flip-leaf.right-half .flip-back img { left: 0; }
-
-  .flip-leaf.left-half .flip-front img { left: 0; }
-  .flip-leaf.left-half .flip-back { transform: rotateY(180deg); }
-  .flip-leaf.left-half .flip-back img { left: -100%; }
-
-  .flip-shade {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(90deg, rgba(0,0,0,0.35), rgba(255,255,255,0.12), rgba(0,0,0,0.35));
-    opacity: 0.45;
-  }
-
-  .nav-arrow {
-    position: fixed;
-    top: 52%;
-    transform: translateY(-50%);
-    width: 42px;
-    height: 74px;
-    border-radius: 12px;
-    background: rgba(15, 23, 42, 0.72);
-    border: 1px solid rgba(148, 163, 184, 0.35);
-    color: #f8fafc;
-    font-size: 21px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    z-index: 90;
-    backdrop-filter: blur(6px);
-    transition: all 0.2s;
-  }
-  .nav-arrow:hover {
-    background: rgba(2, 132, 199, 0.88);
-    border-color: #7dd3fc;
-  }
-  #prev-btn { left: 8px; }
-  #next-btn { right: 8px; }
-
-  #bottombar {
-    position: fixed;
-    bottom: env(safe-area-inset-bottom, 0);
-    left: 0;
-    right: 0;
-    height: 50px;
-    padding: 0 12px;
-    background: var(--panel-bg);
-    backdrop-filter: blur(10px);
-    border-top: 1px solid var(--border-subtle);
+  .card-header-row {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 8px;
-    z-index: 100;
-    transition: transform 0.3s ease, opacity 0.3s ease;
   }
-  #bottombar.hidden-bar {
-    transform: translateY(110%);
-    opacity: 0;
-    pointer-events: none;
-  }
-  #page-info {
-    font-size: 12.5px;
-    font-weight: 700;
-    color: #e2e8f0;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    max-width: 42vw;
-  }
-  #progress-wrap {
-    flex: 1;
-    max-width: 360px;
-    display: flex;
-    align-items: center;
-  }
-  #page-slider {
-    width: 100%;
-    accent-color: #38bdf8;
-    cursor: pointer;
-  }
-
-  #restore-ui-btn {
-    position: fixed;
-    top: 10px;
-    right: 10px;
-    z-index: 120;
-    display: none;
-    background: rgba(15, 23, 42, 0.85);
-    border-color: #38bdf8;
-  }
-  body.clean-mode #restore-ui-btn {
+  .cat-seal {
     display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--cinnabar);
+    background: var(--cinnabar-tint);
+    border: 1px solid rgba(184, 41, 36, 0.38);
+    padding: 3px 10px;
+    border-radius: 5px;
+    font-family: "Microsoft JhengHei", sans-serif;
+  }
+  .scroll-no {
+    font-size: 11.5px;
+    color: var(--ink-muted);
+    font-weight: 700;
+  }
+  .app-title {
+    font-size: 18.5px;
+    font-weight: 900;
+    color: var(--ink-main);
+    line-height: 1.35;
+  }
+  .app-desc {
+    font-size: 14px;
+    color: var(--ink-sub);
+    line-height: 1.65;
+    font-family: "Microsoft JhengHei", "PingFang TC", sans-serif;
+  }
+  .tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 2px;
+  }
+  .tag-chip {
+    font-size: 12px;
+    color: var(--bamboo-dark);
+    background: var(--bamboo-tint);
+    border: 1px solid rgba(74, 107, 83, 0.28);
+    padding: 2px 9px;
+    border-radius: 6px;
+    font-family: "Microsoft JhengHei", sans-serif;
+    font-weight: 600;
+  }
+  .card-actions {
+    padding-top: 12px;
+    border-top: 1px dashed #d5c5ab;
+    display: grid;
+    grid-template-columns: 1.25fr 1fr 1fr;
+    gap: 7px;
+  }
+  .card-actions .btn {
+    padding: 8px 6px;
+    font-size: 12.5px;
   }
 
+  .empty-state {
+    grid-column: 1 / -1;
+    background: var(--paper-card);
+    border: 1.5px dashed #d5c5ab;
+    border-radius: 14px;
+    padding: 44px 20px;
+    text-align: center;
+    color: var(--ink-muted);
+    font-family: "Microsoft JhengHei", sans-serif;
+  }
+
+  /* 彈窗系統 */
   .modal-backdrop {
     position: fixed;
     inset: 0;
-    background: rgba(2, 6, 23, 0.78);
-    backdrop-filter: blur(6px);
-    z-index: 220;
+    background: rgba(35, 31, 32, 0.65);
+    backdrop-filter: blur(4px);
+    z-index: 200;
     display: none;
     align-items: center;
     justify-content: center;
     padding: 16px;
-  }
-  .modal-backdrop.open {
-    display: flex;
-  }
-  .modal-box {
-    width: 100%;
-    max-width: 520px;
-    max-height: 85vh;
     overflow-y: auto;
-    background: #0f172a;
-    border: 1px solid #38bdf8;
-    border-radius: 14px;
-    padding: 18px;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal-panel {
+    background: var(--paper-card);
+    border: 1.5px solid #d5c5ab;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 780px;
+    max-height: 88vh;
+    overflow-y: auto;
+    padding: 22px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
     display: flex;
     flex-direction: column;
-    gap: 14px;
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75);
+    gap: 16px;
   }
-  .modal-header {
+  .modal-panel.narrow-panel {
+    max-width: 420px;
+    text-align: center;
+    align-items: center;
+  }
+  .modal-head {
+    width: 100%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 1px solid var(--border-subtle);
-    padding-bottom: 10px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--paper-edge);
   }
-  .field-group {
+  .modal-head h3 {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--ink-main);
+  }
+
+  /* 通關密語印信驗證盒 */
+  .passcode-seal-icon {
+    width: 64px;
+    height: 64px;
+    background: var(--cinnabar);
+    color: #fffaf3;
+    border-radius: 12px;
     display: flex;
-    flex-direction: column;
-    gap: 6px;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-family: var(--calligraphy-font);
+    box-shadow: 0 8px 20px rgba(184, 41, 36, 0.28), inset 0 0 0 2px rgba(255,250,243,0.45);
   }
-  .field-group label {
+  .passcode-input-wrap {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+  }
+  .passcode-input {
+    width: 100%;
+    padding: 11px 44px 11px 14px;
+    border-radius: 10px;
+    border: 1.5px solid #d5c5ab;
+    background: #fff;
+    color: var(--ink-main);
+    font-size: 16px;
+    text-align: center;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-family: "Microsoft JhengHei", sans-serif;
+  }
+  .passcode-input.masked {
+    -webkit-text-security: disc;
+  }
+  .passcode-input:focus {
+    outline: none;
+    border-color: var(--cinnabar);
+    box-shadow: 0 0 0 3px var(--cinnabar-tint);
+  }
+  .toggle-mask-btn {
+    position: absolute;
+    right: 8px;
+    background: transparent;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 4px 6px;
+    border-radius: 6px;
+    line-height: 1;
+    color: var(--ink-sub);
+  }
+  .toggle-mask-btn:hover {
+    background: var(--paper-bg);
+  }
+  .passcode-error {
+    color: var(--cinnabar);
     font-size: 13px;
     font-weight: 700;
-    color: #bae6fd;
-  }
-  .field-group input, .field-group select {
-    width: 100%;
-    padding: 9px 12px;
-    border-radius: 8px;
-    border: 1px solid rgba(148, 163, 184, 0.4);
-    background: #1e293b;
-    color: #f8fafc;
-    font-size: 14px;
-  }
-  .field-group input:focus, .field-group select:focus {
-    outline: none;
-    border-color: #38bdf8;
+    min-height: 20px;
+    font-family: "Microsoft JhengHei", sans-serif;
   }
 
-  /* 匯出模式卡片選擇 */
-  .export-option-card {
-    background: #1e293b;
-    border: 1.5px solid rgba(148, 163, 184, 0.35);
+  /* QR Code 投影框 */
+  .qr-frame {
+    background: #fff;
+    padding: 16px;
     border-radius: 12px;
-    padding: 14px;
+    border: 2px solid var(--cinnabar);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .qr-frame canvas {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+  .qr-url-box {
+    width: 100%;
+    background: var(--paper-bg);
+    border: 1px solid var(--paper-edge);
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 12.5px;
+    color: var(--bamboo-dark);
+    word-break: break-all;
+    font-family: monospace;
+  }
+
+  /* 工坊管理表單與清單 */
+  .sync-notice {
+    background: var(--cinnabar-tint);
+    border: 1px solid rgba(184, 41, 36, 0.32);
+    border-radius: 10px;
+    padding: 12px 14px;
     display: flex;
     flex-direction: column;
-    gap: 6px;
-    cursor: pointer;
-    transition: all 0.18s ease;
-    text-align: left;
+    gap: 10px;
+    font-family: "Microsoft JhengHei", sans-serif;
   }
-  .export-option-card:hover {
-    border-color: #38bdf8;
-    background: rgba(2, 132, 199, 0.22);
-  }
-  .export-option-card strong {
-    font-size: 15px;
-    color: #e0f2fe;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-  }
-  .export-option-card p {
-    font-size: 12.5px;
+  .sync-notice p {
+    font-size: 13px;
+    color: var(--ink-main);
     line-height: 1.55;
-    color: #cbd5e1;
+  }
+  .editor-form {
+    background: var(--paper-bg);
+    border: 1px solid var(--paper-edge);
+    border-radius: 12px;
+    padding: 16px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    font-family: "Microsoft JhengHei", sans-serif;
+  }
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .form-group.full { grid-column: 1 / -1; }
+  .form-group label {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--ink-sub);
+  }
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    padding: 8px 11px;
+    border-radius: 8px;
+    border: 1px solid #d5c5ab;
+    background: #fff;
+    color: var(--ink-main);
+    font-size: 13.5px;
+    font-family: inherit;
+  }
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    outline: none;
+    border-color: var(--bamboo-green);
   }
 
-  .shelf-list {
+  .manage-list {
     display: flex;
     flex-direction: column;
     gap: 8px;
+    font-family: "Microsoft JhengHei", sans-serif;
   }
-  .shelf-item {
-    background: #1e293b;
-    border: 1.5px solid var(--border-subtle);
+  .manage-item {
+    background: #fff;
+    border: 1px solid var(--paper-edge);
     border-radius: 10px;
     padding: 10px 12px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 8px;
+    gap: 10px;
+    flex-wrap: wrap;
   }
-  .shelf-item.current {
-    border-color: #38bdf8;
-    background: rgba(2, 132, 199, 0.2);
-  }
-  .shelf-meta {
-    min-width: 0;
+  .manage-item-info {
     flex: 1;
+    min-width: 200px;
   }
-  .shelf-meta strong {
+  .manage-item-info strong {
     display: block;
     font-size: 14px;
-    color: #f8fafc;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    color: var(--ink-main);
   }
-  .shelf-meta span {
+  .manage-item-info span {
     font-size: 12px;
-    color: #94a3b8;
+    color: var(--ink-muted);
   }
 
-  #drawer {
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 50px;
-    max-height: 64vh;
-    background: rgba(15, 23, 42, 0.97);
-    border-top: 1px solid #38bdf8;
-    backdrop-filter: blur(12px);
-    z-index: 110;
-    display: none;
-    flex-direction: column;
-    padding: 12px 14px;
-    box-shadow: 0 -12px 35px rgba(0, 0, 0, 0.65);
-  }
-  #drawer.open {
-    display: flex;
-  }
-  .drawer-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 10px;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-  .thumb-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(156px, 1fr));
-    gap: 10px;
-    overflow-y: auto;
-    padding-bottom: 6px;
-  }
-  .thumb-card {
-    background: #1e293b;
-    border: 2px solid transparent;
-    border-radius: 9px;
-    padding: 6px;
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-    cursor: pointer;
-  }
-  .thumb-card.active {
-    border-color: #38bdf8;
-    background: rgba(2, 132, 199, 0.22);
-  }
-  .thumb-card img {
-    width: 100%;
-    height: 86px;
-    object-fit: cover;
-    border-radius: 5px;
-    background: #0f172a;
-  }
-  .thumb-title {
-    font-size: 11.5px;
-    font-weight: 600;
-    color: #e2e8f0;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-  .thumb-actions {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 3px;
-  }
-  .thumb-actions button {
-    padding: 3px 2px;
-    font-size: 11px;
-    justify-content: center;
+  footer {
+    background: var(--paper-card);
+    border-top: 1.5px solid var(--paper-edge);
+    padding: 18px;
+    text-align: center;
+    font-size: 13.5px;
+    color: var(--ink-sub);
+    margin-top: auto;
+    font-family: var(--calligraphy-font);
   }
 
   #toast {
     position: fixed;
-    top: 118px;
+    bottom: 26px;
     left: 50%;
-    transform: translateX(-50%);
-    background: rgba(2, 132, 199, 0.96);
-    color: #fff;
-    padding: 8px 18px;
+    transform: translateX(-50%) translateY(20px);
+    background: var(--ink-main);
+    color: #fcfaf5;
+    padding: 10px 20px;
     border-radius: 999px;
-    font-size: 13px;
-    font-weight: 700;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
-    z-index: 350;
+    font-size: 13.5px;
+    font-weight: 600;
+    font-family: "Microsoft JhengHei", sans-serif;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    z-index: 400;
     opacity: 0;
     pointer-events: none;
-    transition: opacity 0.25s;
+    transition: all 0.25s ease;
     white-space: nowrap;
   }
-  #toast.show { opacity: 1; }
-
-  #drop-zone-mask {
-    position: fixed;
-    inset: 0;
-    background: rgba(2, 132, 199, 0.88);
-    border: 4px dashed #fff;
-    z-index: 400;
-    display: none;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    gap: 12px;
-    font-size: 21px;
-    font-weight: 800;
-    text-align: center;
-    padding: 20px;
+  #toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
   }
-  #drop-zone-mask.active { display: flex; }
 
-  @media (max-width: 768px) {
-    #stage { padding: 126px 8px 54px 8px; }
-    body.reader-only #stage { padding-top: 96px; }
-    .nav-arrow { width: 32px; height: 52px; font-size: 17px; }
-    .book-title-btn { max-width: 155px; font-size: 13px; }
-    button, .btn-label { padding: 5px 8px; font-size: 11.5px; }
-    #page-info { max-width: 36vw; font-size: 11.5px; }
+  @media (max-width: 992px) {
+    .apps-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 640px) {
+    .apps-grid { grid-template-columns: 1fr; }
+    .hero-body { padding: 18px 14px; gap: 6px; }
+    .couplet-line {
+      font-size: clamp(19px, 5.6vw, 24px);
+      letter-spacing: 3px;
+      padding-left: 3px;
+    }
+    .editor-form { grid-template-columns: 1fr; }
+    .card-actions { grid-template-columns: 1fr; }
+    /* 手機版彈窗靠上方定位，避免注音虛擬鍵盤遮擋輸入框與按鈕 */
+    .modal-backdrop {
+      align-items: flex-start;
+      padding-top: 16px;
+    }
+    .modal-panel {
+      max-height: 82vh;
+    }
   }
 </style>
 </head>
-<body class="enhance-on">
+<body>
 
-<div id="topbar">
-  <div class="brand-area">
-    <button class="book-title-btn" id="edit-book-btn" title="點擊修改書名、版面與畫質瘦身等級">
-      <span>📖</span>
-      <span id="display-book-title">未命名互動電子書</span>
-      <span class="edit-only" style="font-size:11px;opacity:0.8;">✏️</span>
-    </button>
-    <span class="badge" id="page-count-badge">0 頁</span>
-  </div>
-
-  <div class="toolbar-group">
-    <label class="btn-label primary edit-only" for="file-input" title="自動保畫質智慧瘦身匯入，支援先匯 1 張再陸續追加">
-      📷 拍照/分批匯入
-    </label>
-    <input type="file" id="file-input" class="edit-only" accept="image/*" multiple style="display:none">
-
-    <button id="shelf-btn" class="edit-only" title="管理多本電子書專案並自動本機儲存">📚 我的書櫃</button>
-    <button id="enhance-btn" class="active-toggle" title="強化文字對比並降低銅版紙反光">✨ 抗反光</button>
-    <button id="flip-mode-btn" class="active-toggle" title="切換 3D 立體翻頁特效或滑順切換">📕 3D翻書</button>
-    <button id="kenburns-btn" title="自動平移動畫特寫左右跨頁">🎬 運鏡</button>
-    <button id="fullscreen-btn" title="隱藏工具列滿版投影">⛶ 滿版</button>
-    <button id="export-btn" class="success edit-only" title="選擇匯出純閱讀版或完整工作站版">💾 匯出HTML</button>
-  </div>
-</div>
-
-<button id="restore-ui-btn" title="顯示工具列">⚙️ 工具列</button>
-
-<div id="stage">
-  <div id="book-wrapper">
-    <div id="book-card">
-      <div id="spine-shadow"></div>
-      <div id="page-viewport">
-        <img id="current-image" alt="書頁畫面">
+  <!-- 1. 頂部卷軸導覽列 -->
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <div class="header-left">
+        <span class="seal-mini">63cepaper-dev</span>
       </div>
-      <div id="flip-overlay"></div>
-
-      <div id="empty-guide" class="visible">
-        <div class="guide-card">
-          <div style="font-size:40px;">📸 ➔ 📖</div>
-          <h2 id="guide-book-heading">歡迎使用 3D 互動電子書工作站</h2>
-          <p>
-            已內建<strong>「保畫質智慧瘦身引擎」</strong>，上傳照片自動優化體積；完成後可自由匯出<strong>「📖 純閱讀分享版」</strong>或<strong>「🛠️ 完整工作站版」</strong>單一離線 HTML！
-          </p>
-          <div class="toolbar-group edit-only" style="justify-content:center;margin-top:4px;">
-            <label class="btn-label primary" for="file-input" style="padding:9px 16px;font-size:14px;">
-              📷 立即拍照 / 匯入書頁照片
-            </label>
-            <button id="guide-edit-title-btn" style="padding:9px 14px;font-size:13.5px;">
-              ✏️ 設定書名與畫質
-            </button>
-          </div>
+      <div class="header-center">
+        <div class="cailun-ai-stamp" role="img" aria-label="蔡倫AI 印章">
+          <span>蔡</span>
+          <span class="latin-glyph">A</span>
+          <span>倫</span>
+          <span class="latin-glyph">I</span>
         </div>
       </div>
+      <div class="header-right">
+        <button class="btn btn-cinnabar btn-sm" id="open-studio-btn">🔏 工坊管理</button>
+      </div>
     </div>
-  </div>
-</div>
+  </header>
 
-<button id="prev-btn" class="nav-arrow" title="上一頁 (←)">❮</button>
-<button id="next-btn" class="nav-arrow" title="下一頁 (→ / 空白鍵)">❯</button>
+  <!-- 2. Hero 頁首：古法蔡倫造紙橫幅 + 書法對聯標語 -->
+  <section class="hero">
+    <div class="hero-scroll">
+      <div class="scroll-roller"></div>
 
-<div id="bottombar">
-  <div id="page-info">尚未匯入書頁</div>
-  <div id="progress-wrap">
-    <input type="range" id="page-slider" min="0" max="0" value="0">
-  </div>
-  <div class="toolbar-group">
-    <button id="reset-zoom-btn" style="display:none">🔍 還原全頁</button>
-    <button id="rotate-current-btn" class="edit-only" title="將目前這一頁順時針旋轉 90°">↻ 轉正</button>
-    <button id="drawer-btn">📑 頁次目錄</button>
-  </div>
-</div>
+      <!-- 四角傳統回紋裝飾 SVG -->
+      <svg class="corner-ornament tl" viewBox="0 0 40 40" fill="none" stroke="#8e1e19" stroke-width="2">
+        <path d="M2 38V2h36M8 32V8h24M14 26V14h12"></path>
+      </svg>
+      <svg class="corner-ornament tr" viewBox="0 0 40 40" fill="none" stroke="#8e1e19" stroke-width="2">
+        <path d="M2 38V2h36M8 32V8h24M14 26V14h12"></path>
+      </svg>
+      <svg class="corner-ornament bl" viewBox="0 0 40 40" fill="none" stroke="#8e1e19" stroke-width="2">
+        <path d="M2 38V2h36M8 32V8h24M14 26V14h12"></path>
+      </svg>
+      <svg class="corner-ornament br" viewBox="0 0 40 40" fill="none" stroke="#8e1e19" stroke-width="2">
+        <path d="M2 38V2h36M8 32V8h24M14 26V14h12"></path>
+      </svg>
 
-<div id="drawer">
-  <div class="drawer-header">
-    <strong id="drawer-heading" style="font-size:13.5px;color:#7dd3fc;">📑 頁面管理（可調順序、旋轉 90°、修改頁碼標題）</strong>
-    <div class="toolbar-group">
-      <label class="btn-label primary edit-only" for="drawer-file-input" style="padding:4px 10px;font-size:12px;">
-        ＋ 繼續新增照片
-      </label>
-      <input type="file" id="drawer-file-input" class="edit-only" accept="image/*" multiple style="display:none">
-      <button id="recompress-all-btn" class="warn edit-only" style="padding:4px 10px;font-size:12px;" title="將目前已匯入的舊大圖一鍵套用智慧瘦身">🪄 壓縮現有全部頁面</button>
-      <button id="clear-pages-btn" class="danger edit-only" style="padding:4px 10px;font-size:12px;">🗑️ 清空本書</button>
-      <button id="close-drawer-btn" style="padding:4px 10px;font-size:12px;">關閉</button>
+      <!-- 古法造紙工坊全景 SVG 橫幅插畫 -->
+      <div class="banner-illustration" aria-hidden="true">
+        <svg viewBox="0 0 1200 220" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="skyGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#e7dcc6"></stop>
+              <stop offset="50%" stop-color="#f6efe2"></stop>
+              <stop offset="100%" stop-color="#e5eef0"></stop>
+            </linearGradient>
+            <linearGradient id="waterGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#4a6b53" stop-opacity="0.22"></stop>
+              <stop offset="50%" stop-color="#2c6e7a" stop-opacity="0.30"></stop>
+              <stop offset="100%" stop-color="#1a4e5c" stop-opacity="0.24"></stop>
+            </linearGradient>
+            <pattern id="bambooScreen" width="8" height="8" patternUnits="userSpaceOnUse">
+              <path d="M0 4h8M4 0v8" stroke="#9e7646" stroke-width="0.7" stroke-opacity="0.45"></path>
+            </pattern>
+          </defs>
+
+          <rect width="1200" height="220" fill="url(#skyGrad)"></rect>
+          <path d="M0 140 Q180 75 360 125 T720 110 T1200 130 L1200 220 L0 220 Z" fill="#dfd2bc" opacity="0.5"></path>
+          <path d="M120 155 Q340 95 560 140 T1020 120 L1200 145 L1200 220 L0 220 Z" fill="#d3c2a6" opacity="0.45"></path>
+
+          <circle cx="980" cy="54" r="28" fill="#b82924" opacity="0.14"></circle>
+          <path d="M240 48 q18-12 36 0 t36 0" fill="none" stroke="#8c765a" stroke-width="1.5" opacity="0.4"></path>
+          <path d="M840 42 q22-14 44 0 t44 0" fill="none" stroke="#8c765a" stroke-width="1.5" opacity="0.35"></path>
+
+          <!-- 左側：翠竹林剪影 -->
+          <g stroke="#4a6b53" stroke-linecap="round" opacity="0.78">
+            <line x1="65" y1="210" x2="72" y2="15" stroke-width="4.5"></line>
+            <line x1="64" y1="160" x2="73" y2="160" stroke-width="2"></line>
+            <line x1="66" y1="108" x2="74" y2="108" stroke-width="2"></line>
+            <line x1="68" y1="56" x2="75" y2="56" stroke-width="2"></line>
+            <line x1="102" y1="210" x2="96" y2="25" stroke-width="3.5"></line>
+            <line x1="94" y1="142" x2="102" y2="142" stroke-width="2"></line>
+            <line x1="95" y1="84" x2="101" y2="84" stroke-width="2"></line>
+            <path d="M72 56 Q95 44 114 52 Q94 60 72 56 Z" fill="#4a6b53" stroke="none"></path>
+            <path d="M72 56 Q52 40 34 48 Q54 58 72 56 Z" fill="#4a6b53" stroke="none"></path>
+            <path d="M97 84 Q120 72 138 80 Q118 88 97 84 Z" fill="#4a6b53" stroke="none"></path>
+            <path d="M68 108 Q44 96 26 104 Q48 114 68 108 Z" fill="#4a6b53" stroke="none"></path>
+          </g>
+
+          <!-- 左中：石臼與搗漿木杵 -->
+          <g transform="translate(215, 112)">
+            <path d="M12 36 Q12 72 52 72 Q92 72 92 36 Z" fill="#8b8378" stroke="#5e574f" stroke-width="2"></path>
+            <ellipse cx="52" cy="36" rx="40" ry="9" fill="#cfc5b4" stroke="#5e574f" stroke-width="1.8"></ellipse>
+            <path d="M56 36 L82 -16 L92 -11 L64 38 Z" fill="#8c5a32" stroke="#4a301e" stroke-width="1.5"></path>
+            <text x="52" y="92" text-anchor="middle" font-size="12" fill="#5c4b3b" font-weight="bold">搗漿製料</text>
+          </g>
+
+          <!-- 中央：古法竹簾抄紙框與紙槽水波 -->
+          <g transform="translate(415, 76)">
+            <rect x="0" y="58" width="170" height="44" rx="4" fill="#8c5a32" stroke="#4a301e" stroke-width="2"></rect>
+            <rect x="8" y="64" width="154" height="14" fill="#d9eef2"></rect>
+            <g transform="rotate(-11, 85, 45)">
+              <rect x="14" y="10" width="142" height="68" rx="3" fill="#fcf9f2" stroke="#6e472b" stroke-width="3.5"></rect>
+              <rect x="20" y="16" width="130" height="56" fill="url(#bambooScreen)"></rect>
+              <rect x="28" y="22" width="114" height="44" fill="#ffffff" opacity="0.88" stroke="#d5c5ab" stroke-width="1"></rect>
+            </g>
+            <text x="85" y="122" text-anchor="middle" font-size="12" fill="#5c4b3b" font-weight="bold">竹簾抄紙</text>
+          </g>
+
+          <!-- 右中：晾紙竹架 -->
+          <g transform="translate(665, 58)">
+            <line x1="10" y1="18" x2="10" y2="122" stroke="#6e472b" stroke-width="4" stroke-linecap="round"></line>
+            <line x1="150" y1="18" x2="150" y2="122" stroke="#6e472b" stroke-width="4" stroke-linecap="round"></line>
+            <line x1="0" y1="26" x2="160" y2="26" stroke="#8c5a32" stroke-width="4" stroke-linecap="round"></line>
+            <rect x="24" y="26" width="48" height="74" fill="#fffdf8" stroke="#cbbba0" stroke-width="1.5"></rect>
+            <line x1="32" y1="40" x2="64" y2="40" stroke="#b82924" stroke-width="1.5" opacity="0.5"></line>
+            <line x1="32" y1="52" x2="64" y2="52" stroke="#75706c" stroke-width="1.2" opacity="0.45"></line>
+            <line x1="32" y1="64" x2="58" y2="64" stroke="#75706c" stroke-width="1.2" opacity="0.45"></line>
+
+            <rect x="88" y="26" width="48" height="74" fill="#fffdf8" stroke="#cbbba0" stroke-width="1.5"></rect>
+            <line x1="96" y1="40" x2="128" y2="40" stroke="#4a6b53" stroke-width="1.5" opacity="0.55"></line>
+            <line x1="96" y1="52" x2="128" y2="52" stroke="#75706c" stroke-width="1.2" opacity="0.45"></line>
+            <line x1="96" y1="64" x2="122" y2="64" stroke="#75706c" stroke-width="1.2" opacity="0.45"></line>
+            <text x="80" y="138" text-anchor="middle" font-size="12" fill="#5c4b3b" font-weight="bold">焙乾成卷</text>
+          </g>
+
+          <!-- 右側：展開卷軸與 AI 數位光點 -->
+          <g transform="translate(910, 52)">
+            <rect x="18" y="22" width="185" height="96" rx="4" fill="#fffdf9" stroke="#b38942" stroke-width="2"></rect>
+            <rect x="10" y="16" width="10" height="108" rx="3" fill="#5c3d28"></rect>
+            <rect x="201" y="16" width="10" height="108" rx="3" fill="#5c3d28"></rect>
+            <g stroke="#4a6b53" stroke-width="2" stroke-linecap="round" opacity="0.82">
+              <line x1="36" y1="42" x2="88" y2="42"></line>
+              <line x1="36" y1="58" x2="124" y2="58" stroke="#b82924"></line>
+              <line x1="36" y1="74" x2="108" y2="74"></line>
+              <line x1="36" y1="90" x2="76" y2="90"></line>
+            </g>
+            <g fill="#4a6b53" stroke="#4a6b53" stroke-width="1.3">
+              <circle cx="152" cy="46" r="4"></circle>
+              <circle cx="180" cy="64" r="4.5" fill="#b82924" stroke="#b82924"></circle>
+              <circle cx="148" cy="88" r="4"></circle>
+              <line x1="152" y1="46" x2="180" y2="64"></line>
+              <line x1="180" y1="64" x2="148" y2="88"></line>
+              <line x1="152" y1="46" x2="148" y2="88" stroke-dasharray="2 2"></line>
+            </g>
+            <text x="110" y="142" text-anchor="middle" font-size="12" fill="#344f3c" font-weight="bold">AI 數位成書</text>
+          </g>
+
+          <!-- 底部流動水波紋 -->
+          <path d="M0 192 Q60 182 120 192 T240 192 T360 192 T480 192 T600 192 T720 192 T840 192 T960 192 T1080 192 T1200 192 L1200 220 L0 220 Z" fill="url(#waterGrad)"></path>
+          <path d="M0 204 Q75 195 150 204 T300 204 T450 204 T600 204 T750 204 T900 204 T1050 204 T1200 204" fill="none" stroke="#4a6b53" stroke-width="1.3" opacity="0.38"></path>
+        </svg>
+      </div>
+
+      <!-- 書法對聯標語區：上下兩行獨立置中、不換行、視覺完全齊平 -->
+      <div class="hero-body" role="banner">
+        <div class="couplet-line">承古法造紙之魂</div>
+        <div class="couplet-line">鑄現代<span class="en-ai">AI</span>之器</div>
+      </div>
+
+      <div class="scroll-roller bottom"></div>
     </div>
-  </div>
-  <div class="thumb-grid" id="thumb-grid"></div>
-</div>
+  </section>
 
-<!-- 匯出版本選擇彈窗 -->
-<div class="modal-backdrop" id="export-modal">
-  <div class="modal-box">
-    <div class="modal-header">
-      <strong style="font-size:16px;color:#38bdf8;">💾 選擇離線 HTML 匯出模式</strong>
-      <button id="close-export-modal">✕</button>
+  <!-- 3. 搜尋與分類篩選列 -->
+  <section class="controls-section">
+    <div class="search-row">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="search-input" placeholder="搜尋程式名稱、教學功能簡介">
+      </div>
+      <div class="stats-pill" id="stats-pill">共收錄 7 件數位紙卷</div>
     </div>
-    <div style="font-size:13px;color:#94a3b8;">
-      目前書籍：<strong style="color:#f8fafc;" id="export-summary-text">未命名（0 頁）</strong>
-    </div>
+    <div class="category-tabs" id="category-tabs"><button class="tab-btn active">
+      <span>📜 全部卷軸</span>
+      <span class="tab-count">7</span>
+    </button><button class="tab-btn">
+      <span>📖 互動電子書與閱讀</span>
+      <span class="tab-count">1</span>
+    </button><button class="tab-btn">
+      <span>🎬 影音動畫與音樂</span>
+      <span class="tab-count">1</span>
+    </button><button class="tab-btn">
+      <span>🎮 課堂遊戲與班級經營</span>
+      <span class="tab-count">3</span>
+    </button><button class="tab-btn">
+      <span>🛠️ 教學工具與效率助手</span>
+      <span class="tab-count">2</span>
+    </button></div>
+  </section>
 
-    <div class="export-option-card" id="do-export-reader-btn">
-      <strong>
-        <span>📖 純閱讀分享版（適合學生、家長與家人）</span>
-        <span class="badge">推薦分享</span>
-      </strong>
-      <p>
-        隱藏拍照匯入、書櫃管理、旋轉、刪除與再匯出等編輯工具，介面更簡潔；讀者仍可使用 <strong>3D 翻頁、點擊局部放大、抗反光增強、自動運鏡、滿版投影與頁次目錄跳轉</strong>。
+  <!-- 4. 立軸書卷作品卡片區 -->
+  <main class="main-grid-wrap">
+    <div class="apps-grid" id="apps-grid"><article class="app-card">
+      <div class="card-roller-top"></div>
+      <svg class="card-watermark" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
+        <path d="M52 8v48h-3V8h3zm-1 14c-10-4-19 1-25 8 9 1 18-2 25-8zm0 16c-9-3-17 1-22 7 8 1 16-2 22-7z"></path>
+      </svg>
+      <div class="card-inner">
+        <div class="card-top">
+          <div class="card-header-row">
+            <span class="cat-seal">🎮 課堂遊戲與班級經營</span>
+            <span class="scroll-no">卷之1</span>
+          </div>
+          <h2 class="app-title">翰林3上7-12國字注音找新家</h2>
+          <p class="app-desc">以寄居蟹找新家的概念，來設計國字部件與注音聲母、韻母和幾聲也可以來找新家的複習遊戲。</p>
+          <div class="tag-list"><span class="tag-chip">#AI 協作</span></div>
+        </div>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="https://63cepaper-dev.github.io/-/?room=TW_G3_CRAB&amp;openExternalBrowser=1" target="_blank" rel="noopener noreferrer">🚀 開啟程式</a>
+          <button class="btn" data-act="copy">🔗 複製連結</button>
+          <button class="btn" data-act="qr">📱 QR Code</button>
+        </div>
+      </div>
+      <div class="card-roller-bottom"></div>
+    </article><article class="app-card">
+      <div class="card-roller-top"></div>
+      <svg class="card-watermark" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
+        <path d="M52 8v48h-3V8h3zm-1 14c-10-4-19 1-25 8 9 1 18-2 25-8zm0 16c-9-3-17 1-22 7 8 1 16-2 22-7z"></path>
+      </svg>
+      <div class="card-inner">
+        <div class="card-top">
+          <div class="card-header-row">
+            <span class="cat-seal">🎮 課堂遊戲與班級經營</span>
+            <span class="scroll-no">卷之2</span>
+          </div>
+          <h2 class="app-title">三角形、四邊形俄羅斯方塊遊戲</h2>
+          <p class="app-desc">透過遊戲方式讓孩子認識正方形、長方形、三角形和面積等概念。</p>
+          <div class="tag-list"><span class="tag-chip">#AI 協作</span></div>
+        </div>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="https://63cepaper-dev.github.io/Tetris/" target="_blank" rel="noopener noreferrer">🚀 開啟程式</a>
+          <button class="btn" data-act="copy">🔗 複製連結</button>
+          <button class="btn" data-act="qr">📱 QR Code</button>
+        </div>
+      </div>
+      <div class="card-roller-bottom"></div>
+    </article><article class="app-card">
+      <div class="card-roller-top"></div>
+      <svg class="card-watermark" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
+        <path d="M52 8v48h-3V8h3zm-1 14c-10-4-19 1-25 8 9 1 18-2 25-8zm0 16c-9-3-17 1-22 7 8 1 16-2 22-7z"></path>
+      </svg>
+      <div class="card-inner">
+        <div class="card-top">
+          <div class="card-header-row">
+            <span class="cat-seal">🛠️ 教學工具與效率助手</span>
+            <span class="scroll-no">卷之3</span>
+          </div>
+          <h2 class="app-title">雙語功課表製作小幫手</h2>
+          <p class="app-desc">可用拖拉的方式快速完成雙語功課表，可生成pdf檔案和圖片檔。</p>
+          <div class="tag-list"><span class="tag-chip">#AI 協作</span></div>
+        </div>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="https://63cepaper-dev.github.io/ymps-class-schedule/" target="_blank" rel="noopener noreferrer">🚀 開啟程式</a>
+          <button class="btn" data-act="copy">🔗 複製連結</button>
+          <button class="btn" data-act="qr">📱 QR Code</button>
+        </div>
+      </div>
+      <div class="card-roller-bottom"></div>
+    </article><article class="app-card">
+      <div class="card-roller-top"></div>
+      <svg class="card-watermark" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
+        <path d="M52 8v48h-3V8h3zm-1 14c-10-4-19 1-25 8 9 1 18-2 25-8zm0 16c-9-3-17 1-22 7 8 1 16-2 22-7z"></path>
+      </svg>
+      <div class="card-inner">
+        <div class="card-top">
+          <div class="card-header-row">
+            <span class="cat-seal">🎮 課堂遊戲與班級經營</span>
+            <span class="scroll-no">卷之4</span>
+          </div>
+          <h2 class="app-title">班級大屏獎勵按時交功課互動程式</h2>
+          <p class="app-desc">可以配合班級人數增減寄居蟹，每天有按時繳交功課就可餵食一次，累積一定次數就可以升級寄居蟹的外殼。</p>
+          <div class="tag-list"><span class="tag-chip">#AI 協作</span></div>
+        </div>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="https://63cepaper-dev.github.io/hermit-crab/" target="_blank" rel="noopener noreferrer">🚀 開啟程式</a>
+          <button class="btn" data-act="copy">🔗 複製連結</button>
+          <button class="btn" data-act="qr">📱 QR Code</button>
+        </div>
+      </div>
+      <div class="card-roller-bottom"></div>
+    </article><article class="app-card">
+      <div class="card-roller-top"></div>
+      <svg class="card-watermark" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
+        <path d="M52 8v48h-3V8h3zm-1 14c-10-4-19 1-25 8 9 1 18-2 25-8zm0 16c-9-3-17 1-22 7 8 1 16-2 22-7z"></path>
+      </svg>
+      <div class="card-inner">
+        <div class="card-top">
+          <div class="card-header-row">
+            <span class="cat-seal">🎬 影音動畫與音樂</span>
+            <span class="scroll-no">卷之5</span>
+          </div>
+          <h2 class="app-title">MV合成工作室</h2>
+          <p class="app-desc">可以上傳音樂和srt檔歌詞，就可以自動生成字幕，也可以生成srt檔歌詞。可以上傳照片和影片，就可以生成1080PMV影片。</p>
+          <div class="tag-list"><span class="tag-chip">#AI 協作</span></div>
+        </div>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="https://63cepaper-dev.github.io/ymps-mv/" target="_blank" rel="noopener noreferrer">🚀 開啟程式</a>
+          <button class="btn" data-act="copy">🔗 複製連結</button>
+          <button class="btn" data-act="qr">📱 QR Code</button>
+        </div>
+      </div>
+      <div class="card-roller-bottom"></div>
+    </article><article class="app-card">
+      <div class="card-roller-top"></div>
+      <svg class="card-watermark" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
+        <path d="M52 8v48h-3V8h3zm-1 14c-10-4-19 1-25 8 9 1 18-2 25-8zm0 16c-9-3-17 1-22 7 8 1 16-2 22-7z"></path>
+      </svg>
+      <div class="card-inner">
+        <div class="card-top">
+          <div class="card-header-row">
+            <span class="cat-seal">🛠️ 教學工具與效率助手</span>
+            <span class="scroll-no">卷之6</span>
+          </div>
+          <h2 class="app-title">評量結果分析表</h2>
+          <p class="app-desc">各班老師個別輸入評量成績組距人數，即可自動加總統計全學年的人數，並自動生成反思修正。</p>
+          <div class="tag-list"><span class="tag-chip">#AI 協作</span></div>
+        </div>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="https://63cepaper-dev.github.io/ymps-grade-analyzer/" target="_blank" rel="noopener noreferrer">🚀 開啟程式</a>
+          <button class="btn" data-act="copy">🔗 複製連結</button>
+          <button class="btn" data-act="qr">📱 QR Code</button>
+        </div>
+      </div>
+      <div class="card-roller-bottom"></div>
+    </article><article class="app-card">
+      <div class="card-roller-top"></div>
+      <svg class="card-watermark" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
+        <path d="M52 8v48h-3V8h3zm-1 14c-10-4-19 1-25 8 9 1 18-2 25-8zm0 16c-9-3-17 1-22 7 8 1 16-2 22-7z"></path>
+      </svg>
+      <div class="card-inner">
+        <div class="card-top">
+          <div class="card-header-row">
+            <span class="cat-seal">📖 互動電子書與閱讀</span>
+            <span class="scroll-no">卷之7</span>
+          </div>
+          <h2 class="app-title">3D 互動電子書拍照製作工作站</h2>
+          <p class="app-desc">手機拍照或匯入書頁照片即成 3D 翻頁電子書，內建保畫質智慧瘦身、抗反光增強、點擊局部放大，支援匯出純閱讀版或完整工作站單一離線 HTML。</p>
+          <div class="tag-list"><span class="tag-chip">#單檔 HTML</span><span class="tag-chip">#離線可用</span><span class="tag-chip">#手機適配</span><span class="tag-chip">#AI 協作</span></div>
+        </div>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="https://63cepaper-dev.github.io/E-book/" target="_blank" rel="noopener noreferrer">🚀 開啟程式</a>
+          <button class="btn" data-act="copy">🔗 複製連結</button>
+          <button class="btn" data-act="qr">📱 QR Code</button>
+        </div>
+      </div>
+      <div class="card-roller-bottom"></div>
+    </article></div>
+  </main>
+
+  <!-- 頁尾 -->
+  <footer>
+    蔡倫AI © 2026 63cepaper-dev｜承古法造紙之魂 ・ 鑄現代 AI 之器
+  </footer>
+
+  <!-- 5. 通關密語印信驗證彈窗 -->
+  <div class="modal-backdrop" id="auth-modal">
+    <div class="modal-panel narrow-panel">
+      <div class="modal-head">
+        <h3>🔏 工坊印信驗證</h3>
+        <button class="btn btn-sm" id="close-auth-btn">✕</button>
+      </div>
+      <div class="passcode-seal-icon" aria-hidden="true">印</div>
+      <p class="sans" style="font-size:14px;color:var(--ink-sub);line-height:1.6;">
+        此區為造紙工坊掌印管理介面，請輸入<strong>通關密語</strong>以解鎖新增、編修與匯出功能：
       </p>
+      <form id="auth-form" style="width:100%;display:flex;flex-direction:column;gap:10px;">
+        <div class="passcode-input-wrap">
+          <input type="text" id="passcode-input" class="passcode-input" inputmode="text" autocomplete="off" placeholder="請切換注音輸入工坊掌印密語">
+          <button type="button" id="toggle-mask-btn" class="toggle-mask-btn" title="隱藏/顯示密語" aria-label="隱藏或顯示密語">👁️</button>
+        </div>
+        <div class="passcode-error" id="passcode-error"></div>
+        <button type="submit" class="btn btn-cinnabar" style="width:100%;padding:10px;">🔓 驗證印信並進入工坊</button>
+      </form>
     </div>
+  </div>
 
-    <div class="export-option-card" id="do-export-studio-btn">
-      <strong>
-        <span>🛠️ 完整工作站版（適合老師與同事協作重製）</span>
-        <span class="badge">可再編輯</span>
-      </strong>
-      <p>
-        保留完整製書工作站功能，打開此檔案的人除了可以閱讀本書，還能繼續 <strong>補拍加頁、調整順序、修改頁碼標題，或建立全新的電子書</strong>。
+  <!-- QR Code 掃碼投影彈窗（純前端 Canvas 繪製） -->
+  <div class="modal-backdrop" id="qr-modal">
+    <div class="modal-panel narrow-panel">
+      <div class="modal-head">
+        <h3 id="qr-modal-title">📱 掃碼投影開啟</h3>
+        <button class="btn btn-sm" id="close-qr-btn">✕</button>
+      </div>
+      <p class="sans" style="font-size:13.5px;color:var(--ink-sub);">
+        請學生或同事使用手機相機掃描下方條碼，即可直接開啟程式網頁
       </p>
+      <div class="qr-frame" id="qr-container"></div>
+      <div class="qr-url-box" id="qr-url-text"></div>
+      <div style="display:flex;gap:8px;width:100%;">
+        <button class="btn btn-primary" style="flex:1;" id="qr-copy-btn">🔗 複製網址</button>
+        <a class="btn" style="flex:1;" id="qr-open-link" target="_blank" rel="noopener noreferrer">🚀 新分頁開啟</a>
+      </div>
     </div>
   </div>
-</div>
 
-<!-- 書籍與智慧畫質設定彈窗 -->
-<div class="modal-backdrop" id="book-modal">
-  <div class="modal-box">
-    <div class="modal-header">
-      <strong style="font-size:16px;color:#38bdf8;">✏️ 書籍資訊與智慧瘦身設定</strong>
-      <button id="close-book-modal">✕</button>
-    </div>
-    <div class="field-group">
-      <label for="input-book-title">電子書名稱（匯出離線檔會自動以此命名）</label>
-      <input type="text" id="input-book-title" placeholder="例如：萬能的機器人、三年六班美勞作品集">
-    </div>
-    <div class="field-group">
-      <label for="input-book-subtitle">副標題 / 作者或班級備註（選填）</label>
-      <input type="text" id="input-book-subtitle" placeholder="例如：科技讓生活更便利 / 三年六班共讀">
-    </div>
-    <div class="field-group">
-      <label for="select-quality-preset">上傳自動畫質與瘦身平衡模式</label>
-      <select id="select-quality-preset">
-        <option value="hd">✨ 高畫質投影推薦（長邊 2000px・WebP 86%・約 400KB/頁，注音放大極清晰）</option>
-        <option value="lite">🚀 輕量 LINE 分享模式（長邊 1440px・WebP 80%・約 220KB/頁，多頁傳檔超快）</option>
-        <option value="raw">📷 原始未壓縮（保留相機原檔・體積較大）</option>
-      </select>
-    </div>
-    <div class="field-group">
-      <label for="select-layout-mode">版面視覺模式</label>
-      <select id="select-layout-mode">
-        <option value="spread">雙頁跨頁書本模式（中央顯示立體書脊陰影）</option>
-        <option value="single">單頁直式繪本 / 海報作品模式（無中央書脊線）</option>
-      </select>
-    </div>
-    <div class="toolbar-group" style="justify-content:space-between;">
-      <button id="sound-toggle-btn" class="active-toggle">🔊 翻頁紙張音效：開啟</button>
-      <button id="save-book-settings-btn" class="primary">💾 儲存設定</button>
+  <!-- 工坊管理彈窗 -->
+  <div class="modal-backdrop" id="studio-modal">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h3>🔏 蔡倫AI 工坊管理</h3>
+        <button class="btn btn-sm" id="close-studio-btn">✕</button>
+      </div>
+
+      <div class="sync-notice">
+        <p>
+          <strong>📢 全網同步說明：</strong>您在瀏覽器中新增、編輯或移除的卷軸，會先儲存在您本機 <code>localStorage</code> 供即時預覽；若要讓<strong>所有人點開網址都同步看到最新內容</strong>，請務必點擊下方按鈕下載新版 <code>index.html</code>，並上傳覆蓋至您的 GitHub Pages 儲存庫。
+        </p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-cinnabar btn-sm" id="export-html-btn">💾 匯出更新版 index.html（上傳 GitHub 才會全網同步）</button>
+          <button class="btn btn-sm" id="reset-default-btn" title="還原為預設內建清單">↺ 還原預設</button>
+        </div>
+      </div>
+
+      <!-- 新增 / 編輯表單 -->
+      <form class="editor-form" id="app-form">
+        <input type="hidden" id="edit-index" value="-1">
+        <div class="form-group">
+          <label for="f-title">程式作品名稱 *</label>
+          <input type="text" id="f-title" required="" placeholder="例如：3D 互動電子書拍照製作工作站">
+        </div>
+        <div class="form-group">
+          <label for="f-category">所屬分類 *</label>
+          <select id="f-category">
+            <option value="互動電子書與閱讀">📖 互動電子書與閱讀</option>
+            <option value="影音動畫與音樂">🎬 影音動畫與音樂</option>
+            <option value="課堂遊戲與班級經營">🎮 課堂遊戲與班級經營</option>
+            <option value="教學工具與效率助手">🛠️ 教學工具與效率助手</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="f-url">程式網址 (GitHub Pages URL) *</label>
+          <input type="url" id="f-url" required="" placeholder="https://...">
+        </div>
+        <div class="form-group">
+          <label for="f-tags">特色標籤（以逗號分隔）</label>
+          <input type="text" id="f-tags" placeholder="單檔 HTML, 離線可用, 手機適配">
+        </div>
+        <div class="form-group full">
+          <label for="f-desc">作品簡介與教學特色 *</label>
+          <textarea id="f-desc" rows="2" required="" placeholder="簡要說明這個程式能解決什麼教學或生活需求..."></textarea>
+        </div>
+        <div class="form-group full" style="flex-direction:row;justify-content:flex-end;gap:8px;">
+          <button type="button" class="btn btn-sm" id="cancel-edit-btn" style="display:none;">取消編輯</button>
+          <button type="submit" class="btn btn-primary btn-sm" id="save-app-btn">＋ 新增至造紙工坊</button>
+        </div>
+      </form>
+
+      <!-- 現有作品清單管理 -->
+      <div>
+        <div class="sans" style="font-size:13.5px;font-weight:700;margin-bottom:8px;color:var(--ink-main);">
+          📜 目前已收錄數位紙卷清單（可調整順序、編輯或移除）
+        </div>
+        <div class="manage-list" id="manage-list"><div class="manage-item">
+      <div class="manage-item-info">
+        <strong>1. 翰林3上7-12國字注音找新家</strong>
+        <span>🎮 課堂遊戲與班級經營 ｜ https://63cepaper-dev.github.io/-/?room=TW_G3_CRAB&amp;openExternalBrowser=1</span>
+      </div>
+      <div style="display:flex;gap:5px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-sm" data-act="up" title="上移">▲</button>
+        <button type="button" class="btn btn-sm" data-act="down" title="下移">▼</button>
+        <button type="button" class="btn btn-sm" data-act="edit">✏️ 編輯</button>
+        <button type="button" class="btn btn-sm" style="color:var(--cinnabar);" data-act="del">🗑️</button>
+      </div>
+    </div><div class="manage-item">
+      <div class="manage-item-info">
+        <strong>2. 三角形、四邊形俄羅斯方塊遊戲</strong>
+        <span>🎮 課堂遊戲與班級經營 ｜ https://63cepaper-dev.github.io/Tetris/</span>
+      </div>
+      <div style="display:flex;gap:5px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-sm" data-act="up" title="上移">▲</button>
+        <button type="button" class="btn btn-sm" data-act="down" title="下移">▼</button>
+        <button type="button" class="btn btn-sm" data-act="edit">✏️ 編輯</button>
+        <button type="button" class="btn btn-sm" style="color:var(--cinnabar);" data-act="del">🗑️</button>
+      </div>
+    </div><div class="manage-item">
+      <div class="manage-item-info">
+        <strong>3. 雙語功課表製作小幫手</strong>
+        <span>🛠️ 教學工具與效率助手 ｜ https://63cepaper-dev.github.io/ymps-class-schedule/</span>
+      </div>
+      <div style="display:flex;gap:5px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-sm" data-act="up" title="上移">▲</button>
+        <button type="button" class="btn btn-sm" data-act="down" title="下移">▼</button>
+        <button type="button" class="btn btn-sm" data-act="edit">✏️ 編輯</button>
+        <button type="button" class="btn btn-sm" style="color:var(--cinnabar);" data-act="del">🗑️</button>
+      </div>
+    </div><div class="manage-item">
+      <div class="manage-item-info">
+        <strong>4. 班級大屏獎勵按時交功課互動程式</strong>
+        <span>🎮 課堂遊戲與班級經營 ｜ https://63cepaper-dev.github.io/hermit-crab/</span>
+      </div>
+      <div style="display:flex;gap:5px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-sm" data-act="up" title="上移">▲</button>
+        <button type="button" class="btn btn-sm" data-act="down" title="下移">▼</button>
+        <button type="button" class="btn btn-sm" data-act="edit">✏️ 編輯</button>
+        <button type="button" class="btn btn-sm" style="color:var(--cinnabar);" data-act="del">🗑️</button>
+      </div>
+    </div><div class="manage-item">
+      <div class="manage-item-info">
+        <strong>5. MV合成工作室</strong>
+        <span>🎬 影音動畫與音樂 ｜ https://63cepaper-dev.github.io/ymps-mv/</span>
+      </div>
+      <div style="display:flex;gap:5px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-sm" data-act="up" title="上移">▲</button>
+        <button type="button" class="btn btn-sm" data-act="down" title="下移">▼</button>
+        <button type="button" class="btn btn-sm" data-act="edit">✏️ 編輯</button>
+        <button type="button" class="btn btn-sm" style="color:var(--cinnabar);" data-act="del">🗑️</button>
+      </div>
+    </div><div class="manage-item">
+      <div class="manage-item-info">
+        <strong>6. 評量結果分析表</strong>
+        <span>🛠️ 教學工具與效率助手 ｜ https://63cepaper-dev.github.io/ymps-grade-analyzer/</span>
+      </div>
+      <div style="display:flex;gap:5px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-sm" data-act="up" title="上移">▲</button>
+        <button type="button" class="btn btn-sm" data-act="down" title="下移">▼</button>
+        <button type="button" class="btn btn-sm" data-act="edit">✏️ 編輯</button>
+        <button type="button" class="btn btn-sm" style="color:var(--cinnabar);" data-act="del">🗑️</button>
+      </div>
+    </div><div class="manage-item">
+      <div class="manage-item-info">
+        <strong>7. 3D 互動電子書拍照製作工作站</strong>
+        <span>📖 互動電子書與閱讀 ｜ https://63cepaper-dev.github.io/E-book/</span>
+      </div>
+      <div style="display:flex;gap:5px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-sm" data-act="up" title="上移">▲</button>
+        <button type="button" class="btn btn-sm" data-act="down" title="下移">▼</button>
+        <button type="button" class="btn btn-sm" data-act="edit">✏️ 編輯</button>
+        <button type="button" class="btn btn-sm" style="color:var(--cinnabar);" data-act="del">🗑️</button>
+      </div>
+    </div></div>
+      </div>
     </div>
   </div>
-</div>
 
-<!-- 單頁頁碼與標題編輯彈窗 -->
-<div class="modal-backdrop" id="page-edit-modal">
-  <div class="modal-box">
-    <div class="modal-header">
-      <strong style="font-size:16px;color:#38bdf8;">🏷️ 編輯單頁頁碼與主題說明</strong>
-      <button id="close-page-edit-modal">✕</button>
-    </div>
-    <div class="field-group">
-      <label for="input-page-label">頁碼標籤</label>
-      <input type="text" id="input-page-label" placeholder="例如：封面、P.4 - P.5、第 1 關">
-    </div>
-    <div class="field-group">
-      <label for="input-page-title">本頁標題 / 內容重點說明</label>
-      <input type="text" id="input-page-title" placeholder="例如：機器人的四種機能透視圖">
-    </div>
-    <div class="toolbar-group" style="justify-content:flex-end;">
-      <button id="save-page-edit-btn" class="primary">✅ 套用修改</button>
-    </div>
-  </div>
-</div>
-
-<!-- 我的書櫃 -->
-<div class="modal-backdrop" id="shelf-modal">
-  <div class="modal-box">
-    <div class="modal-header">
-      <strong style="font-size:16px;color:#38bdf8;">📚 我的電子書櫃（自動本機暫存）</strong>
-      <button id="close-shelf-modal">✕</button>
-    </div>
-    <div class="toolbar-group">
-      <button id="new-book-btn" class="primary">＋ 建立新電子書</button>
-      <button id="export-json-btn" title="匯出整本書的專案備份檔">📤 匯出專案(.json)</button>
-      <label class="btn-label" for="import-json-input" title="載入先前備份的專案檔繼續編輯">
-        📥 載入專案(.json)
-      </label>
-      <input type="file" id="import-json-input" accept=".json,application/json" style="display:none">
-    </div>
-    <div class="shelf-list" id="shelf-list"></div>
-  </div>
-</div>
-
-<div id="toast"></div>
-<div id="drop-zone-mask">
-  <div>📂 放開滑鼠即可分批加入書頁照片</div>
-  <div style="font-size:14px;font-weight:500;">自動套用保畫質智慧瘦身，支援單張或多張累積匯入</div>
-</div>
+  <div id="toast" class="">💾 已匯出最新 index.html，上傳覆蓋 GitHub Pages 即可全網同步！</div>
 
 <script>
-const EMBEDDED_BOOK = /*__EMBEDDED_BOOK__*/ null /*__END_EMBEDDED_BOOK__*/;
-const EMBEDDED_READER_ONLY = /*__READER_ONLY__*/ false /*__END_READER_ONLY__*/;
-const STORAGE_KEY_BOOKS = "universal_3d_ebook_library_v3";
-const STORAGE_KEY_ACTIVE_ID = "universal_3d_ebook_active_id_v3";
+// ============================================================================
+// 預設作品清單（透過「🔏 工坊管理」匯出更新版 index.html 時會自動置換此區塊）
+// ============================================================================
+const APPS_DATA = [
+  {
+    "title": "翰林3上7-12國字注音找新家",
+    "category": "課堂遊戲與班級經營",
+    "url": "https://63cepaper-dev.github.io/-/?room=TW_G3_CRAB&openExternalBrowser=1",
+    "tags": [
+      "AI 協作"
+    ],
+    "desc": "以寄居蟹找新家的概念，來設計國字部件與注音聲母、韻母和幾聲也可以來找新家的複習遊戲。"
+  },
+  {
+    "title": "三角形、四邊形俄羅斯方塊遊戲",
+    "category": "課堂遊戲與班級經營",
+    "url": "https://63cepaper-dev.github.io/Tetris/",
+    "tags": [
+      "AI 協作"
+    ],
+    "desc": "透過遊戲方式讓孩子認識正方形、長方形、三角形和面積等概念。"
+  },
+  {
+    "title": "雙語功課表製作小幫手",
+    "category": "教學工具與效率助手",
+    "url": "https://63cepaper-dev.github.io/ymps-class-schedule/",
+    "tags": [
+      "AI 協作"
+    ],
+    "desc": "可用拖拉的方式快速完成雙語功課表，可生成pdf檔案和圖片檔。"
+  },
+  {
+    "title": "班級大屏獎勵按時交功課互動程式",
+    "category": "課堂遊戲與班級經營",
+    "url": "https://63cepaper-dev.github.io/hermit-crab/",
+    "tags": [
+      "AI 協作"
+    ],
+    "desc": "可以配合班級人數增減寄居蟹，每天有按時繳交功課就可餵食一次，累積一定次數就可以升級寄居蟹的外殼。"
+  },
+  {
+    "title": "MV合成工作室",
+    "category": "影音動畫與音樂",
+    "url": "https://63cepaper-dev.github.io/ymps-mv/",
+    "tags": [
+      "AI 協作"
+    ],
+    "desc": "可以上傳音樂和srt檔歌詞，就可以自動生成字幕，也可以生成srt檔歌詞。可以上傳照片和影片，就可以生成1080PMV影片。"
+  },
+  {
+    "title": "評量結果分析表",
+    "category": "教學工具與效率助手",
+    "url": "https://63cepaper-dev.github.io/ymps-grade-analyzer/",
+    "tags": [
+      "AI 協作"
+    ],
+    "desc": "各班老師個別輸入評量成績組距人數，即可自動加總統計全學年的人數，並自動生成反思修正。"
+  },
+  {
+    "title": "3D 互動電子書拍照製作工作站",
+    "category": "互動電子書與閱讀",
+    "url": "https://63cepaper-dev.github.io/E-book/",
+    "tags": [
+      "單檔 HTML",
+      "離線可用",
+      "手機適配",
+      "AI 協作"
+    ],
+    "desc": "手機拍照或匯入書頁照片即成 3D 翻頁電子書，內建保畫質智慧瘦身、抗反光增強、點擊局部放大，支援匯出純閱讀版或完整工作站單一離線 HTML。"
+  }
+];
 
-const QUALITY_PRESETS = {
-  hd: { maxSide: 2000, quality: 0.86, label: "高畫質投影" },
-  lite: { maxSide: 1440, quality: 0.80, label: "輕量分享" },
-  raw: { maxSide: 0, quality: 1.0, label: "原始未壓縮" }
-};
+const CATEGORIES = [
+  { id: "ALL", label: "全部卷軸", icon: "📜" },
+  { id: "互動電子書與閱讀", label: "互動電子書與閱讀", icon: "📖" },
+  { id: "影音動畫與音樂", label: "影音動畫與音樂", icon: "🎬" },
+  { id: "課堂遊戲與班級經營", label: "課堂遊戲與班級經營", icon: "🎮" },
+  { id: "教學工具與效率助手", label: "教學工具與效率助手", icon: "🛠️" }
+];
 
-function generateId() {
-  return "book_" + Date.now() + "_" + Math.random().toString(36).slice(2, 7);
-}
+const STORAGE_KEY = "cailun_ai_apps_v8";
+const AUTH_SESSION_KEY = "cailun_studio_unlocked_v8";
+const STUDIO_PASSCODE = "蔡倫";
 
-function createEmptyBook(title = "我的 3D 互動電子書", subtitle = "拍照即成書・智慧高畫質瘦身版") {
-  return {
-    id: generateId(),
-    title,
-    subtitle,
-    layout: "spread",
-    qualityPreset: "hd",
-    updatedAt: Date.now(),
-    pages: []
-  };
-}
+let apps = [];
+let activeCategory = "ALL";
+let searchQuery = "";
+let currentQrUrl = "";
 
-let library = [];
-let currentBook = null;
-let currentIndex = 0;
-let editingPageIndex = -1;
-let isReaderOnly = Boolean(EMBEDDED_READER_ONLY);
-
-let isFlipping = false;
-let flip3DEnabled = true;
-let soundEnabled = true;
-let enhanceEnabled = true;
-let kenBurnsTimer = null;
-
-let zoomScale = 1;
-let panX = 0;
-let panY = 0;
-let isDragging = false;
-let dragStartX = 0;
-let dragStartY = 0;
-let hasMovedDuringDrag = false;
-
-const currentImg = document.getElementById("current-image");
-const pageViewport = document.getElementById("page-viewport");
-const bookCard = document.getElementById("book-card");
-const emptyGuide = document.getElementById("empty-guide");
-const flipOverlay = document.getElementById("flip-overlay");
-const pageInfo = document.getElementById("page-info");
-const pageSlider = document.getElementById("page-slider");
-const displayBookTitle = document.getElementById("display-book-title");
-const guideBookHeading = document.getElementById("guide-book-heading");
-const pageCountBadge = document.getElementById("page-count-badge");
-const resetZoomBtn = document.getElementById("reset-zoom-btn");
 const toastEl = document.getElementById("toast");
-
 function showToast(msg) {
   toastEl.textContent = msg;
   toastEl.classList.add("show");
-  clearTimeout(showToast._t);
-  showToast._t = setTimeout(() => toastEl.classList.remove("show"), 3200);
+  clearTimeout(showToast._timer);
+  showToast._timer = setTimeout(() => toastEl.classList.remove("show"), 2600);
 }
 
-function estimateBookSizeMB(book) {
-  if (!book || !book.pages || book.pages.length === 0) return "0.0";
-  let bytes = 0;
-  for (const p of book.pages) {
-    if (p.src) bytes += p.src.length;
-  }
-  return (bytes / (1024 * 1024)).toFixed(1);
-}
-
-function applyReaderModeState() {
-  document.body.classList.toggle("reader-only", isReaderOnly);
-  const drawerHeading = document.getElementById("drawer-heading");
-  if (drawerHeading) {
-    drawerHeading.textContent = isReaderOnly
-      ? "📑 頁次目錄（點擊縮圖即可快速跳轉頁面）"
-      : "📑 頁面管理（可調順序、旋轉 90°、修改頁碼標題）";
-  }
-}
-
-function initApp() {
-  applyReaderModeState();
-
-  if (EMBEDDED_BOOK && Array.isArray(EMBEDDED_BOOK.pages)) {
-    currentBook = EMBEDDED_BOOK;
-    if (!currentBook.qualityPreset) currentBook.qualityPreset = "hd";
-    library = [currentBook];
-    return;
-  }
-
+function loadApps() {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY_BOOKS);
-    const activeId = localStorage.getItem(STORAGE_KEY_ACTIVE_ID);
-    if (raw) {
-      const parsed = JSON.parse(raw);
+    // 清除舊版本快取鍵
+    localStorage.removeItem("cailun_ai_papermaking_apps_v6");
+    localStorage.removeItem("cailun_ai_papermaking_apps_v7");
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved) {
+      const parsed = JSON.parse(saved);
       if (Array.isArray(parsed) && parsed.length > 0) {
-        library = parsed;
-        currentBook = library.find(b => b.id === activeId) || library[0];
-        if (!currentBook.qualityPreset) currentBook.qualityPreset = "hd";
+        apps = parsed;
         return;
       }
     }
   } catch (e) {}
-
-  currentBook = createEmptyBook();
-  library = [currentBook];
-  saveLibraryToLocal(true);
+  apps = JSON.parse(JSON.stringify(APPS_DATA));
 }
 
-function saveLibraryToLocal(silent = false) {
-  if (EMBEDDED_BOOK || isReaderOnly) return;
-  currentBook.updatedAt = Date.now();
-  const idx = library.findIndex(b => b.id === currentBook.id);
-  if (idx >= 0) library[idx] = currentBook;
-  else library.unshift(currentBook);
-
+function saveApps() {
   try {
-    localStorage.setItem(STORAGE_KEY_BOOKS, JSON.stringify(library));
-    localStorage.setItem(STORAGE_KEY_ACTIVE_ID, currentBook.id);
-  } catch (e) {
-    if (!silent) {
-      showToast("⚠️ 本機暫存空間已滿，建議點「🪄 壓縮現有全部頁面」或「💾 匯出HTML」");
-    }
-  }
-}
-
-function playFlipSound() {
-  if (!soundEnabled) return;
-  try {
-    const AudioCtx = window.AudioContext || window.webkitAudioContext;
-    if (!playFlipSound._ctx) playFlipSound._ctx = new AudioCtx();
-    const ctx = playFlipSound._ctx;
-    if (ctx.state === "suspended") ctx.resume();
-
-    const duration = 0.24;
-    const bufferSize = Math.floor(ctx.sampleRate * duration);
-    const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
-    const data = buffer.getChannelData(0);
-    for (let i = 0; i < bufferSize; i++) {
-      const env = Math.sin((i / bufferSize) * Math.PI);
-      data[i] = (Math.random() * 2 - 1) * env * 0.26;
-    }
-
-    const noise = ctx.createBufferSource();
-    noise.buffer = buffer;
-
-    const filter = ctx.createBiquadFilter();
-    filter.type = "bandpass";
-    filter.frequency.setValueAtTime(950, ctx.currentTime);
-    filter.frequency.exponentialRampToValueAtTime(2200, ctx.currentTime + duration);
-    filter.Q.value = 1.2;
-
-    noise.connect(filter);
-    filter.connect(ctx.destination);
-    noise.start();
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(apps));
   } catch (e) {}
 }
 
-function parseSmartPageInfo(filename, orderNumber) {
-  const base = filename.replace(/\.[^.]+$/, "");
-  const pageMatch = base.match(/(?:p|page|第)\s*0*(\d{1,3})/i);
-  if (pageMatch) {
-    return {
-      label: `P.${pageMatch[1]}`,
-      title: base
-    };
-  }
-  return {
-    label: `第 ${orderNumber} 頁`,
-    title: base
-  };
+function escapeHtml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
 }
 
-function updateUI() {
-  const pages = currentBook.pages;
-  const mb = estimateBookSizeMB(currentBook);
-  displayBookTitle.textContent = currentBook.title || "未命名互動電子書";
-  guideBookHeading.textContent = currentBook.title || "歡迎使用 3D 互動電子書工作站";
-  document.title = `${currentBook.title} - 3D 互動電子書`;
-
-  if (isReaderOnly) {
-    pageCountBadge.textContent = `共 ${pages.length} 頁`;
-  } else {
-    pageCountBadge.textContent = pages.length > 0 ? `${pages.length} 頁 · 約 ${mb} MB` : "0 頁";
-  }
-
-  document.body.classList.toggle("single-layout", currentBook.layout === "single");
-
-  if (pages.length === 0) {
-    emptyGuide.classList.add("visible");
-    currentImg.removeAttribute("src");
-    pageInfo.textContent = currentBook.subtitle ? `${currentBook.subtitle}（0 頁）` : "尚未匯入書頁";
-    pageSlider.max = 0;
-    pageSlider.value = 0;
-    renderThumbnails();
-    return;
-  }
-
-  emptyGuide.classList.remove("visible");
-  if (currentIndex >= pages.length) currentIndex = pages.length - 1;
-  if (currentIndex < 0) currentIndex = 0;
-
-  const item = pages[currentIndex];
-  currentImg.src = item.src;
-  pageInfo.textContent = `【${item.label}】${item.title}（${currentIndex + 1} / ${pages.length}）`;
-  pageSlider.max = Math.max(0, pages.length - 1);
-  pageSlider.value = currentIndex;
-
-  renderThumbnails();
+function getCategoryIcon(catName) {
+  const found = CATEGORIES.find(c => c.id === catName);
+  return found ? found.icon : "📄";
 }
 
-function applyTransform(instant = false) {
-  if (instant) pageViewport.classList.add("no-transition");
-  else pageViewport.classList.remove("no-transition");
+function renderCategoryTabs() {
+  const container = document.getElementById("category-tabs");
+  container.innerHTML = "";
 
-  pageViewport.style.transform = `translate(${panX}px, ${panY}px) scale(${zoomScale})`;
-  if (zoomScale > 1.02) {
-    bookCard.classList.add("zoomed");
-    resetZoomBtn.style.display = "inline-flex";
-  } else {
-    bookCard.classList.remove("zoomed");
-    resetZoomBtn.style.display = "none";
-  }
-}
+  CATEGORIES.forEach(cat => {
+    const count = cat.id === "ALL"
+      ? apps.length
+      : apps.filter(a => a.category === cat.id).length;
 
-function resetZoom(instant = false) {
-  zoomScale = 1;
-  panX = 0;
-  panY = 0;
-  applyTransform(instant);
-}
-
-function goToPage(targetIndex, allow3D = true) {
-  const pages = currentBook.pages;
-  if (isFlipping || pages.length === 0) return;
-  if (targetIndex < 0 || targetIndex >= pages.length || targetIndex === currentIndex) return;
-
-  stopKenBurns();
-  resetZoom(true);
-
-  if (!allow3D || !flip3DEnabled) {
-    currentIndex = targetIndex;
-    updateUI();
-    return;
-  }
-
-  isFlipping = true;
-  const forward = targetIndex > currentIndex;
-  const oldSrc = pages[currentIndex].src;
-  const newSrc = pages[targetIndex].src;
-
-  playFlipSound();
-
-  currentIndex = targetIndex;
-  updateUI();
-
-  flipOverlay.innerHTML = "";
-  flipOverlay.style.display = "block";
-
-  const leaf = document.createElement("div");
-  leaf.className = "flip-leaf " + (forward ? "right-half" : "left-half");
-
-  const front = document.createElement("div");
-  front.className = "flip-face flip-front";
-  front.innerHTML = `<img src="${oldSrc}"><div class="flip-shade"></div>`;
-
-  const back = document.createElement("div");
-  back.className = "flip-face flip-back";
-  back.innerHTML = `<img src="${newSrc}"><div class="flip-shade"></div>`;
-
-  leaf.appendChild(front);
-  leaf.appendChild(back);
-  flipOverlay.appendChild(leaf);
-
-  requestAnimationFrame(() => {
-    requestAnimationFrame(() => {
-      leaf.style.transform = forward ? "rotateY(-180deg)" : "rotateY(180deg)";
+    const btn = document.createElement("button");
+    btn.className = "tab-btn" + (activeCategory === cat.id ? " active" : "");
+    btn.innerHTML = `
+      <span>${cat.icon} ${cat.label}</span>
+      <span class="tab-count">${count}</span>
+    `;
+    btn.addEventListener("click", () => {
+      activeCategory = cat.id;
+      renderCategoryTabs();
+      renderAppsGrid();
     });
-  });
-
-  setTimeout(() => {
-    flipOverlay.style.display = "none";
-    flipOverlay.innerHTML = "";
-    isFlipping = false;
-  }, 700);
-}
-
-let _supportsWebP = null;
-function checkWebPSupport() {
-  if (_supportsWebP !== null) return _supportsWebP;
-  try {
-    const c = document.createElement("canvas");
-    c.width = 2;
-    c.height = 2;
-    _supportsWebP = c.toDataURL("image/webp").startsWith("data:image/webp");
-  } catch (e) {
-    _supportsWebP = false;
-  }
-  return _supportsWebP;
-}
-
-function smartOptimizeDataUrl(rawDataUrl, presetKey) {
-  const preset = QUALITY_PRESETS[presetKey] || QUALITY_PRESETS.hd;
-  if (!preset.maxSide || preset.maxSide <= 0) {
-    return Promise.resolve(rawDataUrl);
-  }
-
-  return new Promise((resolve) => {
-    const img = new Image();
-    img.onload = () => {
-      try {
-        const w = img.naturalWidth || img.width;
-        const h = img.naturalHeight || img.height;
-        if (!w || !h) {
-          resolve(rawDataUrl);
-          return;
-        }
-
-        const maxSide = preset.maxSide;
-        let targetW = w;
-        let targetH = h;
-        if (Math.max(w, h) > maxSide) {
-          if (w >= h) {
-            targetW = maxSide;
-            targetH = Math.round((h * maxSide) / w);
-          } else {
-            targetH = maxSide;
-            targetW = Math.round((w * maxSide) / h);
-          }
-        }
-
-        const canvas = document.createElement("canvas");
-        canvas.width = targetW;
-        canvas.height = targetH;
-        const ctx = canvas.getContext("2d");
-        ctx.imageSmoothingEnabled = true;
-        ctx.imageSmoothingQuality = "high";
-        ctx.drawImage(img, 0, 0, targetW, targetH);
-
-        const mime = checkWebPSupport() ? "image/webp" : "image/jpeg";
-        const optimized = canvas.toDataURL(mime, preset.quality);
-
-        canvas.width = 0;
-        canvas.height = 0;
-        img.src = "";
-
-        resolve(optimized.length < rawDataUrl.length ? optimized : rawDataUrl);
-      } catch (err) {
-        resolve(rawDataUrl);
-      }
-    };
-    img.onerror = () => resolve(rawDataUrl);
-    img.src = rawDataUrl;
+    container.appendChild(btn);
   });
 }
 
-function readFileDirectAsDataURL(file) {
-  return new Promise((resolve, reject) => {
-    const reader = new FileReader();
-    reader.onload = () => resolve(reader.result);
-    reader.onerror = () => reject(reader.error || new Error("讀取失敗"));
-    reader.readAsDataURL(file);
+function renderAppsGrid() {
+  const grid = document.getElementById("apps-grid");
+  const q = searchQuery.trim().toLowerCase();
+
+  const filtered = apps.filter(item => {
+    const matchCat = (activeCategory === "ALL") || (item.category === activeCategory);
+    if (!matchCat) return false;
+    if (!q) return true;
+    const haystack = [
+      item.title,
+      item.category,
+      item.desc,
+      ...(item.tags || [])
+    ].join(" ").toLowerCase();
+    return haystack.includes(q);
   });
-}
 
-function rotatePage90(index) {
-  if (isReaderOnly) return;
-  const pages = currentBook.pages;
-  if (!pages[index]) return;
-  const item = pages[index];
-  const preset = QUALITY_PRESETS[currentBook.qualityPreset] || QUALITY_PRESETS.hd;
-  const img = new Image();
-  img.onload = () => {
-    const canvas = document.createElement("canvas");
-    canvas.width = img.naturalHeight || img.height;
-    canvas.height = img.naturalWidth || img.width;
-    const ctx = canvas.getContext("2d");
-    ctx.imageSmoothingEnabled = true;
-    ctx.imageSmoothingQuality = "high";
-    ctx.translate(canvas.width / 2, canvas.height / 2);
-    ctx.rotate(Math.PI / 2);
-    ctx.drawImage(img, -img.width / 2, -img.height / 2);
-    const mime = checkWebPSupport() ? "image/webp" : "image/jpeg";
-    item.src = canvas.toDataURL(mime, preset.quality);
-    canvas.width = 0;
-    canvas.height = 0;
-    saveLibraryToLocal(true);
-    updateUI();
-    showToast(`↻ 已將「${item.label}」順時針旋轉 90°`);
-  };
-  img.src = item.src;
-}
+  document.getElementById("stats-pill").textContent =
+    q || activeCategory !== "ALL"
+      ? `篩選顯示 ${filtered.length} / 共 ${apps.length} 件數位紙卷`
+      : `共收錄 ${apps.length} 件數位紙卷`;
 
-async function handleBatchFiles(fileList) {
-  if (isReaderOnly || !fileList || fileList.length === 0) return;
-  const files = Array.from(fileList);
-  files.sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true, sensitivity: "base" }));
-
-  const presetKey = currentBook.qualityPreset || "hd";
-  const startIndex = currentBook.pages.length;
-  let addedCount = 0;
-
-  for (let i = 0; i < files.length; i++) {
-    const file = files[i];
-    if (files.length > 1) {
-      showToast(`✨ 智慧優化第 ${i + 1} / ${files.length} 張...`);
-    }
-    try {
-      const rawDataUrl = await readFileDirectAsDataURL(file);
-      const finalDataUrl = await smartOptimizeDataUrl(rawDataUrl, presetKey);
-      const info = parseSmartPageInfo(file.name, currentBook.pages.length + 1);
-      currentBook.pages.push({
-        id: "p_" + Date.now() + "_" + i,
-        name: file.name,
-        label: info.label,
-        title: info.title,
-        src: finalDataUrl
-      });
-      addedCount++;
-      if (addedCount === 1) {
-        currentIndex = startIndex;
-        resetZoom(true);
-        updateUI();
-      }
-    } catch (err) {
-      showToast(`⚠️ 檔案 ${file.name} 讀取失敗`);
-    }
-  }
-
-  if (addedCount > 0) {
-    saveLibraryToLocal(false);
-    updateUI();
-    const totalMB = estimateBookSizeMB(currentBook);
-    showToast(`✅ 新增 ${addedCount} 張，目前共 ${currentBook.pages.length} 頁（約 ${totalMB} MB）`);
-  }
-}
-
-document.getElementById("recompress-all-btn").addEventListener("click", async () => {
-  if (isReaderOnly) return;
-  const pages = currentBook.pages;
-  if (pages.length === 0) {
-    showToast("⚠️ 目前沒有可壓縮的書頁");
+  if (filtered.length === 0) {
+    grid.innerHTML = `
+      <div class="empty-state">
+        <div style="font-size:32px;margin-bottom:8px;">🍃</div>
+        <div style="font-size:15px;font-weight:700;color:var(--ink-main);margin-bottom:4px;">找不到符合條件的數位紙卷</div>
+        <div style="font-size:13px;">請嘗試更換搜尋關鍵字，或點選「📜 全部卷軸」查看所有作品</div>
+      </div>
+    `;
     return;
   }
-  const presetKey = currentBook.qualityPreset === "raw" ? "hd" : (currentBook.qualityPreset || "hd");
-  const beforeMB = estimateBookSizeMB(currentBook);
-  for (let i = 0; i < pages.length; i++) {
-    showToast(`🪄 正在智慧瘦身第 ${i + 1} / ${pages.length} 頁...`);
-    pages[i].src = await smartOptimizeDataUrl(pages[i].src, presetKey);
-  }
-  saveLibraryToLocal(false);
-  updateUI();
-  const afterMB = estimateBookSizeMB(currentBook);
-  showToast(`🎉 瘦身完成！總容量從 ${beforeMB} MB 降至 ${afterMB} MB`);
-});
 
-function renderThumbnails() {
-  const grid = document.getElementById("thumb-grid");
   grid.innerHTML = "";
-  const pages = currentBook.pages;
-
-  if (pages.length === 0) {
-    grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;color:#94a3b8;padding:20px;font-size:13px;">目前尚無書頁</div>`;
-    return;
-  }
-
-  pages.forEach((p, idx) => {
-    const kb = p.src ? Math.round((p.src.length * 0.75) / 1024) : 0;
-    const card = document.createElement("div");
-    card.className = "thumb-card" + (idx === currentIndex ? " active" : "");
-
-    const actionsHtml = isReaderOnly
-      ? ""
-      : `<div class="thumb-actions">
-          <button data-act="prev" title="往前移">◀</button>
-          <button data-act="next" title="往後移">▶</button>
-          <button data-act="rot" title="旋轉 90°">↻</button>
-          <button data-act="edit" title="編輯頁碼與說明">✏️</button>
-          <button data-act="del" class="danger" style="grid-column:span 4;" title="刪除此頁">🗑️ 刪除此頁</button>
-        </div>`;
-
-    const labelText = isReaderOnly
-      ? `${idx + 1}. ${p.label}｜${p.title}`
-      : `${idx + 1}. ${p.label}｜${p.title} (${kb}KB)`;
+  filtered.forEach((item, idx) => {
+    const card = document.createElement("article");
+    card.className = "app-card";
+    const tagsHtml = (item.tags || [])
+      .map(t => `<span class="tag-chip">#${escapeHtml(t)}</span>`)
+      .join("");
 
     card.innerHTML = `
-      <img src="${p.src}" alt="${p.label}">
-      <div class="thumb-title">${labelText}</div>
-      ${actionsHtml}
+      <div class="card-roller-top"></div>
+      <svg class="card-watermark" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true">
+        <path d="M52 8v48h-3V8h3zm-1 14c-10-4-19 1-25 8 9 1 18-2 25-8zm0 16c-9-3-17 1-22 7 8 1 16-2 22-7z"/>
+      </svg>
+      <div class="card-inner">
+        <div class="card-top">
+          <div class="card-header-row">
+            <span class="cat-seal">${getCategoryIcon(item.category)} ${escapeHtml(item.category)}</span>
+            <span class="scroll-no">卷之${idx + 1}</span>
+          </div>
+          <h2 class="app-title">${escapeHtml(item.title)}</h2>
+          <p class="app-desc">${escapeHtml(item.desc)}</p>
+          <div class="tag-list">${tagsHtml}</div>
+        </div>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">🚀 開啟程式</a>
+          <button class="btn" data-act="copy">🔗 複製連結</button>
+          <button class="btn" data-act="qr">📱 QR Code</button>
+        </div>
+      </div>
+      <div class="card-roller-bottom"></div>
     `;
-    card.addEventListener("click", (e) => {
-      const btn = e.target.closest("button");
-      if (btn && !isReaderOnly) {
-        e.stopPropagation();
-        const act = btn.dataset.act;
-        if (act === "prev" && idx > 0) {
-          [pages[idx - 1], pages[idx]] = [pages[idx], pages[idx - 1]];
-          if (currentIndex === idx) currentIndex--;
-          else if (currentIndex === idx - 1) currentIndex++;
-          saveLibraryToLocal(true);
-          updateUI();
-        } else if (act === "next" && idx < pages.length - 1) {
-          [pages[idx + 1], pages[idx]] = [pages[idx], pages[idx + 1]];
-          if (currentIndex === idx) currentIndex++;
-          else if (currentIndex === idx + 1) currentIndex--;
-          saveLibraryToLocal(true);
-          updateUI();
-        } else if (act === "rot") {
-          rotatePage90(idx);
-        } else if (act === "edit") {
-          openPageEditModal(idx);
-        } else if (act === "del") {
-          pages.splice(idx, 1);
-          if (currentIndex >= pages.length) currentIndex = Math.max(0, pages.length - 1);
-          saveLibraryToLocal(true);
-          updateUI();
-        }
-        return;
-      }
-      goToPage(idx, true);
+
+    card.querySelector('[data-act="copy"]').addEventListener("click", () => {
+      copyTextToClipboard(item.url, `已複製《${item.title}》網址，可直接貼到 LINE 或 FB 分享！`);
     });
+    card.querySelector('[data-act="qr"]').addEventListener("click", () => {
+      openQrModal(item.title, item.url);
+    });
+
     grid.appendChild(card);
   });
 }
 
-function renderShelfList() {
-  const listEl = document.getElementById("shelf-list");
-  listEl.innerHTML = "";
-  library.forEach((book) => {
-    const isCurrent = book.id === currentBook.id;
-    const mb = estimateBookSizeMB(book);
-    const item = document.createElement("div");
-    item.className = "shelf-item" + (isCurrent ? " current" : "");
-    item.innerHTML = `
-      <div class="shelf-meta">
-        <strong>${book.title} ${isCurrent ? "（目前開啟）" : ""}</strong>
-        <span>${book.subtitle || "未填寫副標"} ・ 共 ${book.pages.length} 頁（約 ${mb} MB）</span>
+function copyTextToClipboard(text, successMsg) {
+  const textarea = document.createElement("textarea");
+  textarea.value = text;
+  textarea.style.position = "fixed";
+  textarea.style.opacity = "0";
+  document.body.appendChild(textarea);
+  textarea.focus();
+  textarea.select();
+  try {
+    document.execCommand("copy");
+    showToast(successMsg);
+  } catch (e) {
+    showToast("⚠️ 複製失敗，請手動選取網址複製");
+  }
+  textarea.remove();
+}
+
+// ============================================================================
+// 零外部依賴純前端 Canvas QR Code 產生器
+// ============================================================================
+const QRCodeEngine = (function () {
+  const EXP = new Array(256);
+  const LOG = new Array(256);
+  for (let i = 0; i < 8; i++) EXP[i] = 1 << i;
+  for (let i = 8; i < 256; i++) {
+    EXP[i] = EXP[i - 4] ^ EXP[i - 5] ^ EXP[i - 6] ^ EXP[i - 8];
+  }
+  for (let i = 0; i < 255; i++) LOG[EXP[i]] = i;
+
+  function glog(n) { return LOG[n]; }
+  function gexp(n) {
+    while (n < 0) n += 255;
+    while (n >= 256) n -= 255;
+    return EXP[n];
+  }
+
+  function polyMultiply(p1, p2) {
+    const res = new Array(p1.length + p2.length - 1).fill(0);
+    for (let i = 0; i < p1.length; i++) {
+      for (let j = 0; j < p2.length; j++) {
+        res[i + j] ^= gexp(glog(p1[i]) + glog(p2[j]));
+      }
+    }
+    return res;
+  }
+
+  function getErrorCorrectPoly(ecLength) {
+    let a = [1];
+    for (let i = 0; i < ecLength; i++) {
+      a = polyMultiply(a, [1, gexp(i)]);
+    }
+    return a;
+  }
+
+  const VERSION_INFO = [
+    null,
+    { size: 21, total: 26, ec: 7, blocks: [1, 26, 19] },
+    { size: 25, total: 44, ec: 10, blocks: [1, 44, 34] },
+    { size: 29, total: 70, ec: 15, blocks: [1, 70, 55] },
+    { size: 33, total: 100, ec: 20, blocks: [1, 100, 80] },
+    { size: 37, total: 134, ec: 26, blocks: [1, 134, 108] },
+    { size: 41, total: 172, ec: 18, blocks: [2, 86, 68] },
+    { size: 45, total: 196, ec: 20, blocks: [2, 98, 78] },
+    { size: 49, total: 242, ec: 24, blocks: [2, 121, 97] },
+    { size: 53, total: 292, ec: 30, blocks: [2, 146, 116] },
+    { size: 57, total: 346, ec: 18, blocks: [2, 86, 68, 2, 87, 69] }
+  ];
+
+  const ALIGN_POS = [
+    null, [], [6, 18], [6, 22], [6, 26], [6, 30], [6, 34],
+    [6, 22, 38], [6, 24, 42], [6, 26, 46], [6, 28, 50]
+  ];
+
+  function encodeBytes(text) {
+    const utf8 = new TextEncoder().encode(text);
+    let ver = 1;
+    for (; ver <= 10; ver++) {
+      const info = VERSION_INFO[ver];
+      const cap = ver <= 9 ? info.blocks[2] - 2 : (info.blocks[2] * 2 + info.blocks[5] * 2) - 3;
+      if (utf8.length <= cap) break;
+    }
+    if (ver > 10) ver = 10;
+
+    const info = VERSION_INFO[ver];
+    const bits = [];
+    const pushBits = (val, len) => {
+      for (let i = len - 1; i >= 0; i--) bits.push((val >>> i) & 1);
+    };
+
+    pushBits(4, 4);
+    pushBits(utf8.length, ver <= 9 ? 8 : 16);
+    for (let i = 0; i < utf8.length; i++) pushBits(utf8[i], 8);
+
+    const totalDataCodewords = ver <= 9
+      ? info.blocks[0] * info.blocks[2]
+      : info.blocks[0] * info.blocks[2] + info.blocks[3] * info.blocks[5];
+
+    const maxBits = totalDataCodewords * 8;
+    pushBits(0, Math.min(4, maxBits - bits.length));
+    while (bits.length % 8 !== 0) bits.push(0);
+
+    const dataBytes = [];
+    for (let i = 0; i < bits.length; i += 8) {
+      let b = 0;
+      for (let j = 0; j < 8; j++) b = (b << 1) | bits[i + j];
+      dataBytes.push(b);
+    }
+    let padToggle = true;
+    while (dataBytes.length < totalDataCodewords) {
+      dataBytes.push(padToggle ? 0xec : 0x11);
+      padToggle = !padToggle;
+    }
+
+    const blockList = [];
+    let offset = 0;
+    for (let g = 0; g < info.blocks.length; g += 3) {
+      const count = info.blocks[g];
+      const totalC = info.blocks[g + 1];
+      const dataC = info.blocks[g + 2];
+      const ecC = totalC - dataC;
+      const rsPoly = getErrorCorrectPoly(ecC);
+
+      for (let b = 0; b < count; b++) {
+        const dc = dataBytes.slice(offset, offset + dataC);
+        offset += dataC;
+        const msg = dc.concat(new Array(ecC).fill(0));
+        for (let i = 0; i < dataC; i++) {
+          const factor = msg[i];
+          if (factor !== 0) {
+            for (let j = 0; j < rsPoly.length; j++) {
+              msg[i + j] ^= gexp(glog(rsPoly[j]) + glog(factor));
+            }
+          }
+        }
+        blockList.push({ dc, ec: msg.slice(dataC) });
+      }
+    }
+
+    const finalCodewords = [];
+    const maxDc = Math.max(...blockList.map(b => b.dc.length));
+    for (let i = 0; i < maxDc; i++) {
+      for (const b of blockList) if (i < b.dc.length) finalCodewords.push(b.dc[i]);
+    }
+    const maxEc = Math.max(...blockList.map(b => b.ec.length));
+    for (let i = 0; i < maxEc; i++) {
+      for (const b of blockList) if (i < b.ec.length) finalCodewords.push(b.ec[i]);
+    }
+
+    const size = info.size;
+    const modules = Array.from({ length: size }, () => new Array(size).fill(null));
+    const isFunc = Array.from({ length: size }, () => new Array(size).fill(false));
+
+    function setFunc(r, c, val) {
+      if (r >= 0 && r < size && c >= 0 && c < size) {
+        modules[r][c] = val;
+        isFunc[r][c] = true;
+      }
+    }
+
+    function placeFinder(row, col) {
+      for (let r = -1; r <= 7; r++) {
+        for (let c = -1; c <= 7; c++) {
+          const inOuter = r >= 0 && r <= 6 && c >= 0 && c <= 6;
+          const inInner = r >= 2 && r <= 4 && c >= 2 && c <= 4;
+          const onBorder = r === 0 || r === 6 || c === 0 || c === 6;
+          setFunc(row + r, col + c, inOuter && (onBorder || inInner));
+        }
+      }
+    }
+
+    placeFinder(0, 0);
+    placeFinder(size - 7, 0);
+    placeFinder(0, size - 7);
+
+    const pos = ALIGN_POS[ver];
+    for (let i = 0; i < pos.length; i++) {
+      for (let j = 0; j < pos.length; j++) {
+        const r = pos[i], c = pos[j];
+        if (isFunc[r][c]) continue;
+        for (let dr = -2; dr <= 2; dr++) {
+          for (let dc = -2; dc <= 2; dc++) {
+            setFunc(r + dr, c + dc, Math.max(Math.abs(dr), Math.abs(dc)) !== 1);
+          }
+        }
+      }
+    }
+
+    for (let i = 8; i < size - 8; i++) {
+      if (!isFunc[6][i]) setFunc(6, i, i % 2 === 0);
+      if (!isFunc[i][6]) setFunc(i, 6, i % 2 === 0);
+    }
+
+    for (let i = 0; i < 9; i++) {
+      if (!isFunc[8][i]) setFunc(8, i, false);
+      if (!isFunc[i][8]) setFunc(i, 8, false);
+    }
+    for (let i = 0; i < 8; i++) {
+      if (!isFunc[8][size - 1 - i]) setFunc(8, size - 1 - i, false);
+      if (!isFunc[size - 1 - i][8]) setFunc(size - 1 - i, 8, false);
+    }
+    setFunc(size - 8, 8, true);
+
+    if (ver >= 7) {
+      let vBits = ver << 12;
+      let rem = vBits;
+      for (let i = 17; i >= 12; i--) {
+        if ((rem >>> i) & 1) rem ^= (0x1f25 << (i - 12));
+      }
+      vBits |= rem;
+      for (let i = 0; i < 18; i++) {
+        const bit = ((vBits >>> i) & 1) === 1;
+        const a = Math.floor(i / 3), b = size - 11 + (i % 3);
+        setFunc(a, b, bit);
+        setFunc(b, a, bit);
+      }
+    }
+
+    let bitIdx = 0;
+    const totalBits = finalCodewords.length * 8;
+    let dirUp = true;
+    for (let col = size - 1; col > 0; col -= 2) {
+      if (col === 6) col--;
+      for (let step = 0; step < size; step++) {
+        const r = dirUp ? size - 1 - step : step;
+        for (let dx = 0; dx < 2; dx++) {
+          const c = col - dx;
+          if (isFunc[r][c]) continue;
+          let bit = false;
+          if (bitIdx < totalBits) {
+            const cw = finalCodewords[bitIdx >>> 3];
+            bit = ((cw >>> (7 - (bitIdx & 7))) & 1) === 1;
+            bitIdx++;
+          }
+          if ((r + c) % 2 === 0) bit = !bit;
+          modules[r][c] = bit;
+        }
+      }
+      dirUp = !dirUp;
+    }
+
+    const fmt = 0x77c4;
+    for (let i = 0; i < 15; i++) {
+      const bit = ((fmt >>> i) & 1) === 1;
+      if (i < 6) modules[8][i] = bit;
+      else if (i < 8) modules[8][i + 1] = bit;
+      else modules[8][size - 15 + i] = bit;
+
+      if (i < 8) modules[size - 1 - i][8] = bit;
+      else if (i < 9) modules[15 - i][8] = bit;
+      else modules[14 - i][8] = bit;
+    }
+
+    return modules;
+  }
+
+  function createCanvas(text, pxSize = 230) {
+    const matrix = encodeBytes(text);
+    const count = matrix.length;
+    const quiet = 2;
+    const total = count + quiet * 2;
+    const scale = Math.max(4, Math.floor(pxSize / total));
+    const finalSize = total * scale;
+
+    const canvas = document.createElement("canvas");
+    canvas.width = finalSize;
+    canvas.height = finalSize;
+    const ctx = canvas.getContext("2d");
+
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(0, 0, finalSize, finalSize);
+    ctx.fillStyle = "#231f20";
+
+    for (let r = 0; r < count; r++) {
+      for (let c = 0; c < count; c++) {
+        if (matrix[r][c]) {
+          ctx.fillRect((c + quiet) * scale, (r + quiet) * scale, scale, scale);
+        }
+      }
+    }
+    return canvas;
+  }
+
+  return { createCanvas };
+})();
+
+// QR Code 彈窗控制
+const qrModal = document.getElementById("qr-modal");
+function openQrModal(title, url) {
+  currentQrUrl = url;
+  document.getElementById("qr-modal-title").textContent = `📱 ${title}`;
+  document.getElementById("qr-url-text").textContent = url;
+  document.getElementById("qr-open-link").href = url;
+  const container = document.getElementById("qr-container");
+  container.innerHTML = "";
+  container.appendChild(QRCodeEngine.createCanvas(url, 230));
+  qrModal.classList.add("open");
+}
+document.getElementById("close-qr-btn").addEventListener("click", () => {
+  qrModal.classList.remove("open");
+});
+qrModal.addEventListener("click", (e) => {
+  if (e.target === qrModal) qrModal.classList.remove("open");
+});
+document.getElementById("qr-copy-btn").addEventListener("click", () => {
+  copyTextToClipboard(currentQrUrl, "已複製連結，可貼到 LINE 或 FB 傳送！");
+});
+
+// ============================================================================
+// 5. 通關密語鎖（密語：蔡倫）與工坊管理介面
+// ============================================================================
+const authModal = document.getElementById("auth-modal");
+const authForm = document.getElementById("auth-form");
+const passcodeInput = document.getElementById("passcode-input");
+const toggleMaskBtn = document.getElementById("toggle-mask-btn");
+const passcodeError = document.getElementById("passcode-error");
+const studioModal = document.getElementById("studio-modal");
+
+toggleMaskBtn.addEventListener("click", () => {
+  const isMasked = passcodeInput.classList.toggle("masked");
+  toggleMaskBtn.textContent = isMasked ? "🙈" : "👁️";
+  passcodeInput.focus();
+});
+
+function isStudioUnlocked() {
+  try {
+    return sessionStorage.getItem(AUTH_SESSION_KEY) === "1";
+  } catch (e) {
+    return false;
+  }
+}
+
+function openStudioDirectly() {
+  renderManageList();
+  studioModal.classList.add("open");
+}
+
+document.getElementById("open-studio-btn").addEventListener("click", () => {
+  if (isStudioUnlocked()) {
+    openStudioDirectly();
+    return;
+  }
+  passcodeInput.value = "";
+  passcodeInput.classList.remove("masked");
+  toggleMaskBtn.textContent = "👁️";
+  passcodeError.textContent = "";
+  authModal.classList.add("open");
+  setTimeout(() => passcodeInput.focus(), 60);
+});
+
+document.getElementById("close-auth-btn").addEventListener("click", () => {
+  authModal.classList.remove("open");
+});
+authModal.addEventListener("click", (e) => {
+  if (e.target === authModal) authModal.classList.remove("open");
+});
+
+authForm.addEventListener("submit", (e) => {
+  e.preventDefault();
+  const val = passcodeInput.value.trim();
+  if (val === STUDIO_PASSCODE) {
+    try {
+      sessionStorage.setItem(AUTH_SESSION_KEY, "1");
+    } catch (err) {}
+    authModal.classList.remove("open");
+    showToast("🔓 印信驗證通過，歡迎進入造紙工坊！");
+    openStudioDirectly();
+  } else {
+    passcodeError.textContent = "密語不符，請重新輸入工坊掌印密語";
+    passcodeInput.select();
+  }
+});
+
+// 工坊管理表單與列表操作
+const appForm = document.getElementById("app-form");
+const editIndexInput = document.getElementById("edit-index");
+const saveAppBtn = document.getElementById("save-app-btn");
+const cancelEditBtn = document.getElementById("cancel-edit-btn");
+
+function resetForm() {
+  appForm.reset();
+  editIndexInput.value = "-1";
+  saveAppBtn.textContent = "＋ 新增至造紙工坊";
+  cancelEditBtn.style.display = "none";
+}
+
+function renderManageList() {
+  const list = document.getElementById("manage-list");
+  list.innerHTML = "";
+  apps.forEach((item, idx) => {
+    const row = document.createElement("div");
+    row.className = "manage-item";
+    row.innerHTML = `
+      <div class="manage-item-info">
+        <strong>${idx + 1}. ${escapeHtml(item.title)}</strong>
+        <span>${getCategoryIcon(item.category)} ${escapeHtml(item.category)} ｜ ${escapeHtml(item.url)}</span>
       </div>
-      <div class="toolbar-group">
-        ${!isCurrent ? `<button data-act="open" class="primary">開啟</button>` : ""}
-        <button data-act="dup" title="複製一本">複製</button>
-        ${library.length > 1 ? `<button data-act="remove" class="danger">刪除</button>` : ""}
+      <div style="display:flex;gap:5px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-sm" data-act="up" title="上移">▲</button>
+        <button type="button" class="btn btn-sm" data-act="down" title="下移">▼</button>
+        <button type="button" class="btn btn-sm" data-act="edit">✏️ 編輯</button>
+        <button type="button" class="btn btn-sm" style="color:var(--cinnabar);" data-act="del">🗑️</button>
       </div>
     `;
-    item.querySelectorAll("button").forEach(btn => {
-      btn.addEventListener("click", () => {
-        const act = btn.dataset.act;
-        if (act === "open") {
-          currentBook = book;
-          currentIndex = 0;
-          resetZoom(true);
-          saveLibraryToLocal(true);
-          updateUI();
-          document.getElementById("shelf-modal").classList.remove("open");
-          showToast(`📖 已切換至《${book.title}》`);
-        } else if (act === "dup") {
-          const copy = JSON.parse(JSON.stringify(book));
-          copy.id = generateId();
-          copy.title = book.title + " (複本)";
-          library.unshift(copy);
-          currentBook = copy;
-          currentIndex = 0;
-          saveLibraryToLocal(false);
-          updateUI();
-          renderShelfList();
-          showToast(`📋 已複製《${copy.title}》`);
-        } else if (act === "remove") {
-          library = library.filter(b => b.id !== book.id);
-          if (currentBook.id === book.id) {
-            currentBook = library[0];
-            currentIndex = 0;
-          }
-          saveLibraryToLocal(true);
-          updateUI();
-          renderShelfList();
-          showToast("🗑️ 已從書櫃移除");
-        }
-      });
+
+    row.querySelector('[data-act="up"]').addEventListener("click", () => {
+      if (idx === 0) return;
+      [apps[idx - 1], apps[idx]] = [apps[idx], apps[idx - 1]];
+      saveApps();
+      refreshAll();
     });
-    listEl.appendChild(item);
+    row.querySelector('[data-act="down"]').addEventListener("click", () => {
+      if (idx === apps.length - 1) return;
+      [apps[idx + 1], apps[idx]] = [apps[idx], apps[idx + 1]];
+      saveApps();
+      refreshAll();
+    });
+    row.querySelector('[data-act="edit"]').addEventListener("click", () => {
+      editIndexInput.value = String(idx);
+      document.getElementById("f-title").value = item.title;
+      document.getElementById("f-category").value = item.category;
+      document.getElementById("f-url").value = item.url;
+      document.getElementById("f-tags").value = (item.tags || []).join(", ");
+      document.getElementById("f-desc").value = item.desc;
+      saveAppBtn.textContent = "✅ 儲存修改";
+      cancelEditBtn.style.display = "inline-flex";
+      appForm.scrollIntoView({ behavior: "smooth" });
+    });
+    row.querySelector('[data-act="del"]').addEventListener("click", () => {
+      apps.splice(idx, 1);
+      saveApps();
+      refreshAll();
+      showToast("已移除該項數位紙卷（匯出並上傳 GitHub 後全網同步）");
+    });
+
+    list.appendChild(row);
   });
 }
 
-function stopKenBurns() {
-  if (kenBurnsTimer) {
-    clearTimeout(kenBurnsTimer);
-    kenBurnsTimer = null;
-    document.getElementById("kenburns-btn").classList.remove("active-toggle");
-  }
-}
-
-function startKenBurns() {
-  if (currentBook.pages.length === 0) {
-    showToast("⚠️ 請先匯入書頁照片再啟動運鏡");
-    return;
-  }
-  stopKenBurns();
-  document.getElementById("kenburns-btn").classList.add("active-toggle");
-  const w = bookCard.clientWidth;
-
-  if (currentBook.layout === "single") {
-    zoomScale = 1.45;
-    panX = 0;
-    panY = -bookCard.clientHeight * 0.14;
-    applyTransform(false);
-
-    kenBurnsTimer = setTimeout(() => {
-      panY = bookCard.clientHeight * 0.14;
-      applyTransform(false);
-
-      kenBurnsTimer = setTimeout(() => {
-        resetZoom(false);
-        kenBurnsTimer = setTimeout(() => {
-          if (currentIndex < currentBook.pages.length - 1) {
-            goToPage(currentIndex + 1, true);
-            setTimeout(startKenBurns, 800);
-          } else {
-            stopKenBurns();
-            showToast("🎬 全書自動運鏡播放完畢");
-          }
-        }, 1300);
-      }, 2400);
-    }, 2400);
-    return;
-  }
-
-  zoomScale = 1.65;
-  panX = w * 0.32;
-  panY = 0;
-  applyTransform(false);
-
-  kenBurnsTimer = setTimeout(() => {
-    panX = -w * 0.32;
-    applyTransform(false);
-
-    kenBurnsTimer = setTimeout(() => {
-      resetZoom(false);
-      kenBurnsTimer = setTimeout(() => {
-        if (currentIndex < currentBook.pages.length - 1) {
-          goToPage(currentIndex + 1, true);
-          setTimeout(startKenBurns, 800);
-        } else {
-          stopKenBurns();
-          showToast("🎬 全書自動運鏡播放完畢");
-        }
-      }, 1400);
-    }, 2800);
-  }, 2600);
-}
-
-bookCard.addEventListener("pointerdown", (e) => {
-  if (isFlipping || currentBook.pages.length === 0) return;
-  stopKenBurns();
-  isDragging = true;
-  hasMovedDuringDrag = false;
-  dragStartX = e.clientX - panX;
-  dragStartY = e.clientY - panY;
-});
-
-window.addEventListener("pointermove", (e) => {
-  if (!isDragging) return;
-  const nx = e.clientX - dragStartX;
-  const ny = e.clientY - dragStartY;
-  if (Math.abs(nx - panX) > 5 || Math.abs(ny - panY) > 5) {
-    hasMovedDuringDrag = true;
-  }
-  if (zoomScale > 1.02) {
-    panX = nx;
-    panY = ny;
-    applyTransform(true);
-  }
-});
-
-window.addEventListener("pointerup", (e) => {
-  if (!isDragging) return;
-  isDragging = false;
-
-  if (zoomScale <= 1.02 && hasMovedDuringDrag) {
-    const dx = (e.clientX - dragStartX) - panX;
-    if (dx < -60) goToPage(currentIndex + 1, true);
-    else if (dx > 60) goToPage(currentIndex - 1, true);
-    return;
-  }
-
-  if (!hasMovedDuringDrag && currentBook.pages.length > 0) {
-    if (zoomScale > 1.02) {
-      resetZoom(false);
-    } else {
-      const rect = bookCard.getBoundingClientRect();
-      const clickX = e.clientX - rect.left - rect.width / 2;
-      const clickY = e.clientY - rect.top - rect.height / 2;
-      zoomScale = 1.95;
-      panX = -clickX * (zoomScale - 1);
-      panY = -clickY * (zoomScale - 1);
-      applyTransform(false);
-    }
-  }
-});
-
-bookCard.addEventListener("wheel", (e) => {
-  if (currentBook.pages.length === 0) return;
+appForm.addEventListener("submit", (e) => {
   e.preventDefault();
-  stopKenBurns();
-  const delta = e.deltaY < 0 ? 0.25 : -0.25;
-  zoomScale = Math.min(3.5, Math.max(1, zoomScale + delta));
-  if (zoomScale === 1) {
-    panX = 0;
-    panY = 0;
-  }
-  applyTransform(true);
-}, { passive: false });
+  const title = document.getElementById("f-title").value.trim();
+  const category = document.getElementById("f-category").value;
+  const url = document.getElementById("f-url").value.trim();
+  const tagsRaw = document.getElementById("f-tags").value.trim();
+  const desc = document.getElementById("f-desc").value.trim();
 
-// 打開匯出模式選擇彈窗
-const exportModal = document.getElementById("export-modal");
-document.getElementById("export-btn").addEventListener("click", () => {
-  if (currentBook.pages.length === 0) {
-    showToast("⚠️ 請先匯入至少 1 張書頁照片再匯出離線版！");
-    return;
+  const tags = tagsRaw
+    ? tagsRaw.split(/[,，、]/).map(s => s.trim()).filter(Boolean)
+    : ["AI 協作"];
+
+  const entry = { title, category, url, tags, desc };
+  const editIdx = parseInt(editIndexInput.value, 10);
+
+  if (editIdx >= 0 && apps[editIdx]) {
+    apps[editIdx] = entry;
+    showToast(`✅ 已更新《${title}》`);
+  } else {
+    apps.unshift(entry);
+    showToast(`🎉 已新增《${title}》，請記得匯出並上傳 GitHub 同步！`);
   }
-  const mb = estimateBookSizeMB(currentBook);
-  document.getElementById("export-summary-text").textContent =
-    `《${currentBook.title}》（共 ${currentBook.pages.length} 頁 · 約 ${mb} MB）`;
-  exportModal.classList.add("open");
-});
-document.getElementById("close-export-modal").addEventListener("click", () => {
-  exportModal.classList.remove("open");
+
+  saveApps();
+  resetForm();
+  refreshAll();
 });
 
-function executeExportHtml(readerOnlyMode) {
-  exportModal.classList.remove("open");
-  const mb = estimateBookSizeMB(currentBook);
-  const modeLabel = readerOnlyMode ? "純閱讀分享版" : "完整工作站版";
-  showToast(`📦 正在打包「${modeLabel}」（約 ${mb} MB）...`);
+cancelEditBtn.addEventListener("click", resetForm);
+
+document.getElementById("close-studio-btn").addEventListener("click", () => {
+  studioModal.classList.remove("open");
+});
+studioModal.addEventListener("click", (e) => {
+  if (e.target === studioModal) studioModal.classList.remove("open");
+});
+
+document.getElementById("reset-default-btn").addEventListener("click", () => {
+  apps = JSON.parse(JSON.stringify(APPS_DATA));
+  saveApps();
+  resetForm();
+  refreshAll();
+  showToast("↺ 已還原為預設作品清單");
+});
+
+// 一鍵匯出包含最新 APPS_DATA 資料的完整獨立 index.html
+document.getElementById("export-html-btn").addEventListener("click", () => {
+  studioModal.classList.remove("open");
+  qrModal.classList.remove("open");
+  authModal.classList.remove("open");
 
   setTimeout(() => {
-    // 打包前先確保頁面抽屜與彈窗處於關閉狀態，避免匯出後的檔案一打開就浮著遮罩
-    document.getElementById("drawer").classList.remove("open");
-    document.querySelectorAll(".modal-backdrop").forEach(m => m.classList.remove("open"));
+    const rawHtml = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+    const serializedApps = JSON.stringify(apps, null, 2).replace(/<\/script/gi, "<\\/script");
+    const targetRegex = /const APPS_DATA = \[[\s\S]*?\];/;
 
-    const docHtml = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
-    const serialized = JSON.stringify(currentBook).replace(/<\/script/gi, "<\\/script");
+    if (!targetRegex.test(rawHtml)) {
+      showToast("⚠️ 匯出資料置換失敗");
+      return;
+    }
 
-    const bookMarkerRegex = /\/\*__EMBEDDED_BOOK__\*\/[\s\S]*?\/\*__END_EMBEDDED_BOOK__\*\//;
-    const modeMarkerRegex = /\/\*__READER_ONLY__\*\/[\s\S]*?\/\*__END_READER_ONLY__\*\//;
-
-    let finalHtml = docHtml.replace(
-      bookMarkerRegex,
-      `/*__EMBEDDED_BOOK__*/ ${serialized} /*__END_EMBEDDED_BOOK__*/`
-    );
-    finalHtml = finalHtml.replace(
-      modeMarkerRegex,
-      `/*__READER_ONLY__*/ ${readerOnlyMode ? "true" : "false"} /*__END_READER_ONLY__*/`
-    );
-
-    const safeTitle = (currentBook.title || "互動電子書").replace(/[\\/:*?"<>|]/g, "_");
-    const blob = new Blob([finalHtml], { type: "text/html;charset=utf-8" });
+    const updatedHtml = rawHtml.replace(targetRegex, `const APPS_DATA = ${serializedApps};`);
+    const blob = new Blob([updatedHtml], { type: "text/html;charset=utf-8" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `${safeTitle}_共${currentBook.pages.length}頁_${modeLabel}.html`;
+    a.download = "index.html";
     document.body.appendChild(a);
     a.click();
     a.remove();
     URL.revokeObjectURL(url);
-    showToast(`🎉 已匯出《${safeTitle}》${modeLabel}！`);
-  }, 120);
+    showToast("💾 已匯出最新 index.html，上傳覆蓋 GitHub Pages 即可全網同步！");
+  }, 100);
+});
+
+document.getElementById("search-input").addEventListener("input", (e) => {
+  searchQuery = e.target.value;
+  renderAppsGrid();
+});
+
+function refreshAll() {
+  renderCategoryTabs();
+  renderAppsGrid();
+  renderManageList();
 }
 
-document.getElementById("do-export-reader-btn").addEventListener("click", () => executeExportHtml(true));
-document.getElementById("do-export-studio-btn").addEventListener("click", () => executeExportHtml(false));
-
-document.getElementById("export-json-btn").addEventListener("click", () => {
-  const safeTitle = (currentBook.title || "電子書專案").replace(/[\\/:*?"<>|]/g, "_");
-  const blob = new Blob([JSON.stringify(currentBook)], { type: "application/json;charset=utf-8" });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = `${safeTitle}_專案備份.json`;
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
-  URL.revokeObjectURL(url);
-  showToast("📤 已匯出專案備份檔 (.json)");
-});
-
-document.getElementById("import-json-input").addEventListener("change", function () {
-  const file = this.files && this.files[0];
-  if (!file) return;
-  const reader = new FileReader();
-  reader.onload = () => {
-    try {
-      const imported = JSON.parse(reader.result);
-      if (imported && Array.isArray(imported.pages)) {
-        imported.id = generateId();
-        library.unshift(imported);
-        currentBook = imported;
-        currentIndex = 0;
-        saveLibraryToLocal(false);
-        updateUI();
-        renderShelfList();
-        showToast(`📥 已載入《${imported.title}》（共 ${imported.pages.length} 頁）`);
-      } else {
-        showToast("⚠️ 專案檔格式不正確");
-      }
-    } catch (e) {
-      showToast("⚠️ 無法解析專案檔");
-    }
-  };
-  reader.readAsText(file);
-});
-
-function openBookModal() {
-  if (isReaderOnly) return;
-  document.getElementById("input-book-title").value = currentBook.title || "";
-  document.getElementById("input-book-subtitle").value = currentBook.subtitle || "";
-  document.getElementById("select-layout-mode").value = currentBook.layout || "spread";
-  document.getElementById("select-quality-preset").value = currentBook.qualityPreset || "hd";
-  document.getElementById("book-modal").classList.add("open");
-}
-document.getElementById("edit-book-btn").addEventListener("click", openBookModal);
-document.getElementById("guide-edit-title-btn").addEventListener("click", openBookModal);
-document.getElementById("close-book-modal").addEventListener("click", () => {
-  document.getElementById("book-modal").classList.remove("open");
-});
-document.getElementById("save-book-settings-btn").addEventListener("click", () => {
-  const t = document.getElementById("input-book-title").value.trim();
-  const sub = document.getElementById("input-book-subtitle").value.trim();
-  const lay = document.getElementById("select-layout-mode").value;
-  const qPreset = document.getElementById("select-quality-preset").value;
-  if (t) currentBook.title = t;
-  currentBook.subtitle = sub;
-  currentBook.layout = lay;
-  currentBook.qualityPreset = qPreset;
-  saveLibraryToLocal(true);
-  updateUI();
-  document.getElementById("book-modal").classList.remove("open");
-  showToast("✅ 已更新書籍與畫質設定");
-});
-
-document.getElementById("sound-toggle-btn").addEventListener("click", (e) => {
-  soundEnabled = !soundEnabled;
-  e.currentTarget.classList.toggle("active-toggle", soundEnabled);
-  e.currentTarget.textContent = soundEnabled ? "🔊 翻頁紙張音效：開啟" : "🔇 翻頁紙張音效：關閉";
-});
-
-function openPageEditModal(idx) {
-  if (isReaderOnly) return;
-  editingPageIndex = idx;
-  const item = currentBook.pages[idx];
-  if (!item) return;
-  document.getElementById("input-page-label").value = item.label || "";
-  document.getElementById("input-page-title").value = item.title || "";
-  document.getElementById("page-edit-modal").classList.add("open");
-}
-document.getElementById("close-page-edit-modal").addEventListener("click", () => {
-  document.getElementById("page-edit-modal").classList.remove("open");
-});
-document.getElementById("save-page-edit-btn").addEventListener("click", () => {
-  if (editingPageIndex >= 0 && currentBook.pages[editingPageIndex]) {
-    const lbl = document.getElementById("input-page-label").value.trim();
-    const ttl = document.getElementById("input-page-title").value.trim();
-    if (lbl) currentBook.pages[editingPageIndex].label = lbl;
-    if (ttl) currentBook.pages[editingPageIndex].title = ttl;
-    saveLibraryToLocal(true);
-    updateUI();
-    showToast("✅ 已更新本頁資訊");
-  }
-  document.getElementById("page-edit-modal").classList.remove("open");
-});
-
-document.getElementById("shelf-btn").addEventListener("click", () => {
-  if (isReaderOnly) return;
-  renderShelfList();
-  document.getElementById("shelf-modal").classList.add("open");
-});
-document.getElementById("close-shelf-modal").addEventListener("click", () => {
-  document.getElementById("shelf-modal").classList.remove("open");
-});
-document.getElementById("new-book-btn").addEventListener("click", () => {
-  const newBook = createEmptyBook(`新電子書 #${library.length + 1}`, "");
-  library.unshift(newBook);
-  currentBook = newBook;
-  currentIndex = 0;
-  resetZoom(true);
-  saveLibraryToLocal(true);
-  updateUI();
-  renderShelfList();
-  document.getElementById("shelf-modal").classList.remove("open");
-  openBookModal();
-});
-
-document.getElementById("file-input").addEventListener("change", function () {
-  if (this.files && this.files.length > 0) handleBatchFiles(this.files);
-});
-document.getElementById("drawer-file-input").addEventListener("change", function () {
-  if (this.files && this.files.length > 0) handleBatchFiles(this.files);
-});
-
-document.getElementById("prev-btn").addEventListener("click", () => goToPage(currentIndex - 1, true));
-document.getElementById("next-btn").addEventListener("click", () => goToPage(currentIndex + 1, true));
-pageSlider.addEventListener("input", (e) => goToPage(parseInt(e.target.value, 10), false));
-resetZoomBtn.addEventListener("click", () => resetZoom(false));
-document.getElementById("rotate-current-btn").addEventListener("click", () => {
-  if (currentBook.pages.length > 0) rotatePage90(currentIndex);
-});
-
-document.getElementById("enhance-btn").addEventListener("click", (e) => {
-  enhanceEnabled = !enhanceEnabled;
-  document.body.classList.toggle("enhance-on", enhanceEnabled);
-  e.currentTarget.classList.toggle("active-toggle", enhanceEnabled);
-  showToast(enhanceEnabled ? "✨ 已開啟抗反光與文字清晰增強" : "🖼️ 已切換為原始影像色彩");
-});
-
-document.getElementById("flip-mode-btn").addEventListener("click", (e) => {
-  flip3DEnabled = !flip3DEnabled;
-  e.currentTarget.classList.toggle("active-toggle", flip3DEnabled);
-  e.currentTarget.textContent = flip3DEnabled ? "📕 3D翻書" : "📄 滑順切頁";
-  showToast(flip3DEnabled ? "📕 已開啟 3D 立體翻頁特效" : "📄 已切換為滑順無折疊切頁");
-});
-
-document.getElementById("kenburns-btn").addEventListener("click", () => {
-  if (kenBurnsTimer) stopKenBurns();
-  else startKenBurns();
-});
-
-document.getElementById("fullscreen-btn").addEventListener("click", () => {
-  document.body.classList.add("clean-mode");
-  document.getElementById("topbar").classList.add("hidden-bar");
-  document.getElementById("bottombar").classList.add("hidden-bar");
-  if (document.documentElement.requestFullscreen) {
-    document.documentElement.requestFullscreen().catch(() => {});
-  }
-});
-
-document.getElementById("restore-ui-btn").addEventListener("click", () => {
-  document.body.classList.remove("clean-mode");
-  document.getElementById("topbar").classList.remove("hidden-bar");
-  document.getElementById("bottombar").classList.remove("hidden-bar");
-  if (document.fullscreenElement && document.exitFullscreen) {
-    document.exitFullscreen().catch(() => {});
-  }
-});
-
-document.getElementById("drawer-btn").addEventListener("click", () => {
-  document.getElementById("drawer").classList.toggle("open");
-});
-document.getElementById("close-drawer-btn").addEventListener("click", () => {
-  document.getElementById("drawer").classList.remove("open");
-});
-
-document.getElementById("clear-pages-btn").addEventListener("click", () => {
-  if (isReaderOnly) return;
-  stopKenBurns();
-  resetZoom(true);
-  currentBook.pages = [];
-  currentIndex = 0;
-  saveLibraryToLocal(true);
-  updateUI();
-  showToast("🗑️ 已清空本書所有頁面");
-});
-
-const dropMask = document.getElementById("drop-zone-mask");
-window.addEventListener("dragover", (e) => {
-  if (isReaderOnly) return;
-  e.preventDefault();
-  dropMask.classList.add("active");
-});
-dropMask.addEventListener("dragleave", () => dropMask.classList.remove("active"));
-window.addEventListener("drop", (e) => {
-  if (isReaderOnly) return;
-  e.preventDefault();
-  dropMask.classList.remove("active");
-  if (e.dataTransfer && e.dataTransfer.files) {
-    handleBatchFiles(e.dataTransfer.files);
-  }
-});
-
-window.addEventListener("keydown", (e) => {
-  if (e.target && (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA")) return;
-  if (e.key === "ArrowRight" || e.key === " ") {
-    e.preventDefault();
-    goToPage(currentIndex + 1, true);
-  } else if (e.key === "ArrowLeft") {
-    e.preventDefault();
-    goToPage(currentIndex - 1, true);
-  } else if (e.key === "Escape") {
-    if (zoomScale > 1.02) resetZoom(false);
-    else if (document.body.classList.contains("clean-mode")) {
-      document.getElementById("restore-ui-btn").click();
-    }
-  }
-});
-
-initApp();
-updateUI();
+loadApps();
+refreshAll();
 </script>
-</body>
-</html>
+
+</body></html>
