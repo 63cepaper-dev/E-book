@@ -2072,9 +2072,15 @@ function triggerDirectDownload(blob, fileName, modeLabel) {
 }
 
 function executeExportHtml(readerOnlyMode, useNativeShare = false) {
+  if (isReaderOnly) {
+    showToast("📖 此為純閱讀分享版，直接點選書頁或頁次目錄即可翻閱");
+    return;
+  }
   const mb = estimateBookSizeMB(currentBook);
   const modeLabel = readerOnlyMode ? "純閱讀分享版" : "完整工作站版";
-  showToast(`📦 正在打包「${modeLabel}」（約 ${mb} MB）...`);
+  if (!readerOnlyMode) {
+    showToast(`📦 正在打包「${modeLabel}」（約 ${mb} MB）...`);
+  }
 
   setTimeout(async () => {
     const { blob, fileName } = buildExportHtmlBlob(readerOnlyMode);
