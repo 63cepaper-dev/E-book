@@ -1,9 +1,8 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
+<html lang="zh-Hant"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>3D 互動電子書與電子相簿製作工作站</title>
+<title>師友-明燈築夢 - 3D 互動電子書</title>
 <style>
   :root {
     --bg-dark: #0f172a;
@@ -788,13 +787,13 @@
   }
 </style>
 </head>
-<body class="enhance-on">
+<body class="enhance-on single-layout">
 
 <div id="topbar">
   <div class="brand-area">
     <button class="book-title-btn" id="edit-book-btn" title="點擊修改名稱、類型（電子書/電子相簿）與畫質設定">
       <span id="display-book-icon">📖</span>
-      <span id="display-book-title">未命名互動電子書</span>
+      <span id="display-book-title">師友-明燈築夢</span>
       <span class="edit-only" style="font-size:11px;opacity:0.8;">✏️</span>
     </button>
     <span class="badge" id="book-kind-badge">電子書</span>
@@ -805,7 +804,7 @@
     <label class="btn-label primary edit-only" for="file-input" title="自動保畫質智慧瘦身匯入，支援先匯 1 張再陸續追加">
       📷 拍照/匯入照片
     </label>
-    <input type="file" id="file-input" class="edit-only" accept="image/*" multiple style="display:none">
+    <input type="file" id="file-input" class="edit-only" accept="image/*" multiple="" style="display:none">
 
     <button id="shelf-btn" title="瀏覽與管理電子書、電子相簿與雲端硬碟連結">📚 我的書櫃</button>
     <button id="enhance-btn" class="active-toggle" title="強化文字對比並降低銅版紙反光">✨ 抗反光</button>
@@ -820,12 +819,12 @@
 
 <div id="stage">
   <div id="book-wrapper">
-    <div id="book-card">
+    <div id="book-card" class="">
       <div id="spine-shadow"></div>
-      <div id="page-viewport">
+      <div id="page-viewport" class="no-transition" style="transform: translate(0px, 0px) scale(1);">
         <img id="current-image" alt="書頁畫面">
       </div>
-      <div id="flip-overlay"></div>
+      <div id="flip-overlay" style="display: none;"></div>
 
       <div id="empty-guide" class="visible">
         <div class="guide-card">
@@ -855,12 +854,12 @@
 <button id="next-btn" class="nav-arrow" title="下一頁 (→ / 空白鍵)">❯</button>
 
 <div id="bottombar">
-  <div id="page-info">尚未匯入頁面</div>
+  <div id="page-info">☁️ 已登錄雲端硬碟連結（可於「📚 我的書櫃」開啟或複製分享）</div>
   <div id="progress-wrap">
     <input type="range" id="page-slider" min="0" max="0" value="0">
   </div>
   <div class="toolbar-group">
-    <button id="reset-zoom-btn" style="display:none">🔍 還原全頁</button>
+    <button id="reset-zoom-btn" style="display: none;">🔍 還原全頁</button>
     <button id="rotate-current-btn" class="edit-only" title="將目前這一頁順時針旋轉 90°">↻ 轉正</button>
     <button id="drawer-btn">📑 頁次目錄</button>
   </div>
@@ -873,13 +872,13 @@
       <label class="btn-label primary edit-only" for="drawer-file-input" style="padding:4px 10px;font-size:12px;">
         ＋ 繼續新增照片
       </label>
-      <input type="file" id="drawer-file-input" class="edit-only" accept="image/*" multiple style="display:none">
+      <input type="file" id="drawer-file-input" class="edit-only" accept="image/*" multiple="" style="display:none">
       <button id="recompress-all-btn" class="warn edit-only" style="padding:4px 10px;font-size:12px;" title="將目前已匯入的舊大圖一鍵套用智慧瘦身">🪄 壓縮現有全部頁面</button>
       <button id="clear-pages-btn" class="danger edit-only" style="padding:4px 10px;font-size:12px;">🗑️ 清空本書</button>
       <button id="close-drawer-btn" style="padding:4px 10px;font-size:12px;">關閉</button>
     </div>
   </div>
-  <div class="thumb-grid" id="thumb-grid"></div>
+  <div class="thumb-grid" id="thumb-grid"><div style="grid-column:1/-1;text-align:center;color:#94a3b8;padding:20px;font-size:13px;">目前尚無頁面</div></div>
 </div>
 
 <!-- 匯出與雲端硬碟分享彈窗 -->
@@ -890,7 +889,7 @@
       <button id="close-export-modal">✕</button>
     </div>
     <div style="font-size:13px;color:#94a3b8;">
-      目前作品：<strong style="color:#f8fafc;" id="export-summary-text">未命名（0 頁）</strong>
+      目前作品：<strong style="color:#f8fafc;" id="export-summary-text">【電子書】《師友》（共 5 頁 · 約 1.2 MB）</strong>
     </div>
 
     <div class="export-option-card">
@@ -1007,7 +1006,7 @@
 <div class="modal-backdrop" id="shelf-modal">
   <div class="modal-box">
     <div class="modal-header">
-      <strong style="font-size:16px;color:#38bdf8;">📚 我的書櫃（電子書 & 電子相簿）</strong>
+      <strong style="font-size:16px;color:#38bdf8;">📚 我的書櫃（電子書 &amp; 電子相簿）</strong>
       <button id="close-shelf-modal">✕</button>
     </div>
 
@@ -1037,12 +1036,120 @@
     </div>
 
     <div class="shelf-tabs" id="shelf-tabs">
-      <button class="shelf-tab-btn active" data-kind="all">📚 全部館藏</button>
-      <button class="shelf-tab-btn" data-kind="ebook">📖 電子書</button>
-      <button class="shelf-tab-btn" data-kind="album">🖼️ 電子相簿</button>
+      <button class="shelf-tab-btn active" data-kind="all">📚 全部館藏 (4)</button>
+      <button class="shelf-tab-btn" data-kind="ebook">📖 電子書 (4)</button>
+      <button class="shelf-tab-btn" data-kind="album">🖼️ 電子相簿 (0)</button>
     </div>
 
-    <div class="shelf-list" id="shelf-list"></div>
+    <div class="shelf-list" id="shelf-list"><div class="shelf-item current">
+      <div class="shelf-item-top">
+        <div class="shelf-meta">
+          <strong>
+            <span class="badge ">📖 電子書</span>
+            <span>師友-明燈築夢 （目前開啟）</span>
+          </strong>
+          <span>
+            教育雙月刊 ・
+            雲端連結書目
+          </span>
+        </div>
+        <div class="toolbar-group">
+          
+          <button data-act="dup" title="複製">複製</button>
+          <button data-act="remove" class="danger">刪除</button>
+        </div>
+      </div>
+      <div class="shelf-cloud-row">
+          <span class="shelf-cloud-url" title="https://drive.google.com/file/d/1ky4d214gaWWI5pynFt_VqKZLkodNavZz/view?usp=drivesdk">☁️ https://drive.google.com/file/d/1ky4d214gaWWI5pynFt_VqKZLkodNavZz/view?usp=drivesdk</span>
+          <div class="toolbar-group">
+            <a href="https://drive.google.com/file/d/1ky4d214gaWWI5pynFt_VqKZLkodNavZz/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+              <button type="button" class="success" style="padding:3px 8px;font-size:11.5px;">🌐 開啟雲端</button>
+            </a>
+            <button type="button" data-act="copy-cloud" style="padding:3px 8px;font-size:11.5px;">🔗 複製連結</button>
+          </div>
+        </div>
+    </div><div class="shelf-item">
+      <div class="shelf-item-top">
+        <div class="shelf-meta">
+          <strong>
+            <span class="badge ">📖 電子書</span>
+            <span>萬能機器人電子書 </span>
+          </strong>
+          <span>
+            拍照即成書・智慧高畫質瘦身版 ・
+            雲端連結書目
+          </span>
+        </div>
+        <div class="toolbar-group">
+          <button data-act="open" class="primary">開啟</button>
+          <button data-act="dup" title="複製">複製</button>
+          <button data-act="remove" class="danger">刪除</button>
+        </div>
+      </div>
+      <div class="shelf-cloud-row">
+          <span class="shelf-cloud-url" title="https://drive.google.com/file/d/1ZQCzT8Efyq0RRyWzvBo6Av3ZFwfmbcmW/view?usp=drivesdk">☁️ https://drive.google.com/file/d/1ZQCzT8Efyq0RRyWzvBo6Av3ZFwfmbcmW/view?usp=drivesdk</span>
+          <div class="toolbar-group">
+            <a href="https://drive.google.com/file/d/1ZQCzT8Efyq0RRyWzvBo6Av3ZFwfmbcmW/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+              <button type="button" class="success" style="padding:3px 8px;font-size:11.5px;">🌐 開啟雲端</button>
+            </a>
+            <button type="button" data-act="copy-cloud" style="padding:3px 8px;font-size:11.5px;">🔗 複製連結</button>
+          </div>
+        </div>
+    </div><div class="shelf-item">
+      <div class="shelf-item-top">
+        <div class="shelf-meta">
+          <strong>
+            <span class="badge ">📖 電子書</span>
+            <span>書韻 </span>
+          </strong>
+          <span>
+            大學書法社社刊 ・
+            雲端連結書目
+          </span>
+        </div>
+        <div class="toolbar-group">
+          <button data-act="open" class="primary">開啟</button>
+          <button data-act="dup" title="複製">複製</button>
+          <button data-act="remove" class="danger">刪除</button>
+        </div>
+      </div>
+      <div class="shelf-cloud-row">
+          <span class="shelf-cloud-url" title="https://drive.google.com/file/d/1UxtdNejefdSyBuWfbdZNfXuDDZ46JoOe/view?usp=drivesdk">☁️ https://drive.google.com/file/d/1UxtdNejefdSyBuWfbdZNfXuDDZ46JoOe/view?usp=drivesdk</span>
+          <div class="toolbar-group">
+            <a href="https://drive.google.com/file/d/1UxtdNejefdSyBuWfbdZNfXuDDZ46JoOe/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+              <button type="button" class="success" style="padding:3px 8px;font-size:11.5px;">🌐 開啟雲端</button>
+            </a>
+            <button type="button" data-act="copy-cloud" style="padding:3px 8px;font-size:11.5px;">🔗 複製連結</button>
+          </div>
+        </div>
+    </div><div class="shelf-item">
+      <div class="shelf-item-top">
+        <div class="shelf-meta">
+          <strong>
+            <span class="badge ">📖 電子書</span>
+            <span>萬能機器人電子書 </span>
+          </strong>
+          <span>
+            拍照即成書・智慧高畫質瘦身版 ・
+            雲端連結書目
+          </span>
+        </div>
+        <div class="toolbar-group">
+          <button data-act="open" class="primary">開啟</button>
+          <button data-act="dup" title="複製">複製</button>
+          <button data-act="remove" class="danger">刪除</button>
+        </div>
+      </div>
+      <div class="shelf-cloud-row">
+          <span class="shelf-cloud-url" title="https://drive.google.com/file/d/1QyUJE75Ib8l9YWjNJgg7VcJF0VN7YWTR/view?usp=drivesdk">☁️ https://drive.google.com/file/d/1QyUJE75Ib8l9YWjNJgg7VcJF0VN7YWTR/view?usp=drivesdk</span>
+          <div class="toolbar-group">
+            <a href="https://drive.google.com/file/d/1QyUJE75Ib8l9YWjNJgg7VcJF0VN7YWTR/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+              <button type="button" class="success" style="padding:3px 8px;font-size:11.5px;">🌐 開啟雲端</button>
+            </a>
+            <button type="button" data-act="copy-cloud" style="padding:3px 8px;font-size:11.5px;">🔗 複製連結</button>
+          </div>
+        </div>
+    </div></div>
   </div>
 </div>
 
@@ -1078,7 +1185,7 @@
   </div>
 </div>
 
-<div id="toast"></div>
+<div id="toast" class="">📖 已切換至《師友-明燈築夢》</div>
 <div id="drop-zone-mask">
   <div>📂 放開滑鼠即可分批加入書頁或相簿照片</div>
   <div style="font-size:14px;font-weight:500;">自動套用保畫質智慧瘦身，支援單張或多張累積匯入</div>
@@ -1086,7 +1193,52 @@
 
 <script>
 // 做法 2：內建公開書櫃清單（點擊「🌐 匯出含最新書櫃的 index.html」會自動把所有書目與雲端連結寫入此處）
-const PUBLIC_SHELF_DATA = /*__PUBLIC_SHELF__*/ [] /*__END_PUBLIC_SHELF__*/;
+const PUBLIC_SHELF_DATA = /*__PUBLIC_SHELF__*/ [
+  {
+    "id": "book_1796113708280_po2eo",
+    "kind": "ebook",
+    "title": "師友-明燈築夢",
+    "subtitle": "教育雙月刊",
+    "cloudUrl": "https://drive.google.com/file/d/1ky4d214gaWWI5pynFt_VqKZLkodNavZz/view?usp=drivesdk",
+    "layout": "single",
+    "qualityPreset": "hd",
+    "updatedAt": 1796114135512,
+    "pages": []
+  },
+  {
+    "id": "book_1796035108526_y6yh0",
+    "kind": "ebook",
+    "title": "萬能機器人電子書",
+    "subtitle": "拍照即成書・智慧高畫質瘦身版",
+    "cloudUrl": "https://drive.google.com/file/d/1ZQCzT8Efyq0RRyWzvBo6Av3ZFwfmbcmW/view?usp=drivesdk",
+    "layout": "spread",
+    "qualityPreset": "hd",
+    "updatedAt": 1796114092843,
+    "pages": []
+  },
+  {
+    "id": "book_1796102835777_qu1nz",
+    "kind": "ebook",
+    "title": "書韻",
+    "subtitle": "大學書法社社刊",
+    "cloudUrl": "https://drive.google.com/file/d/1UxtdNejefdSyBuWfbdZNfXuDDZ46JoOe/view?usp=drivesdk",
+    "layout": "single",
+    "qualityPreset": "hd",
+    "updatedAt": 1796113566133,
+    "pages": []
+  },
+  {
+    "id": "book_1795764997808_o85rk",
+    "kind": "ebook",
+    "title": "萬能機器人電子書",
+    "subtitle": "拍照即成書・智慧高畫質瘦身版",
+    "cloudUrl": "https://drive.google.com/file/d/1QyUJE75Ib8l9YWjNJgg7VcJF0VN7YWTR/view?usp=drivesdk",
+    "layout": "spread",
+    "qualityPreset": "hd",
+    "updatedAt": 1796113519946,
+    "pages": []
+  }
+] /*__END_PUBLIC_SHELF__*/;
 const EMBEDDED_BOOK = /*__EMBEDDED_BOOK__*/ null /*__END_EMBEDDED_BOOK__*/;
 const EMBEDDED_READER_ONLY = /*__READER_ONLY__*/ false /*__END_READER_ONLY__*/;
 
@@ -2078,8 +2230,8 @@ function executeExportHtml(readerOnlyMode, useNativeShare = false) {
   }
   const mb = estimateBookSizeMB(currentBook);
   const modeLabel = readerOnlyMode ? "純閱讀分享版" : "完整工作站版";
-  if (!readerOnlyMode) {
-    showToast(`📦 正在打包「${modeLabel}」（約 ${mb} MB）...`);
+  if (readerOnlyMode === false) {
+    showToast(`🛠️ 正在產生「${modeLabel}」（約 ${mb} MB）...`);
   }
 
   setTimeout(async () => {
@@ -2396,5 +2548,6 @@ window.addEventListener("keydown", (e) => {
 initApp();
 updateUI();
 </script>
-</body>
-</html>
+
+
+</body></html>
